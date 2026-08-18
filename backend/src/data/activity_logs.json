@@ -1,5 +1,18 @@
 [
   {
+    "id": "log_82547a64-dd96-4def-a991-5228bd243bd6",
+    "adminId": "usr_super_admin",
+    "adminName": "مدیر ارشد",
+    "adminEmail": "admin@sangehsan.ir",
+    "action": "update_product",
+    "entity": "product",
+    "details": {
+      "productId": "azna-white-stone",
+      "name": "سنگ ازنا"
+    },
+    "timestamp": "2026-08-18T08:08:20.458Z"
+  },
+  {
     "id": "log_d5f19669-6e0d-4641-8ac4-c8809fe88ee0",
     "adminId": "usr_super_admin",
     "adminName": "مدیر ارشد",

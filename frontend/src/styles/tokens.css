@@ -28,6 +28,7 @@
   --color-gold-champagne: #FFE066;
   --color-gold-warm: #E0B840;
   --color-gold-rich: #C5A028;
+  --color-heading-gold: #C9A227;
   --color-gold-metallic: #D4AF37;
   --color-gold-pure: #FFD700;
   --color-gold-medium: #C5A059;
@@ -39,7 +40,7 @@
   --color-border-gold: #C5A059;
 
   /* ----- Typography ----- */
-  --font-main: "Peyda", Tahoma, sans-serif;
+  --font-main: "IRANYekan", "Vazir", Tahoma, sans-serif;
 
   /* ----- Border Radius ----- */
   --radius-sm: 4px;

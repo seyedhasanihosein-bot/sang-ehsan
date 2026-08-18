@@ -142,13 +142,24 @@ const products = [
     "description": "سنگ ازنا با زمینه سفید روشن و خطوط طوسی ظریف، مناسب طراحی‌های مینیمال، فضاهای روشن و پروژه‌های معاصر.",
     "englishDescription": "A bright white crystal stone with subtle grey lines, ideal for minimal, light-filled, contemporary projects.",
     "arabicDescription": "حجر أزنا الأبيض بخطوط رمادية هادئة، مثالي للتصاميم البسيطة والمضيئة والمشاريع المعاصرة.",
-    "mainImage": "/images/stones/azna.svg",
+    "mainImage": "/uploads/1787040492662-819917441.jpg",
     "galleryImages": [
-      "/images/stones/azna.svg"
+      "/uploads/1787040492662-819917441.jpg"
     ],
     "isFeatured": true,
     "createdAt": "2026-07-31T00:00:00.000Z",
-    "updatedAt": "2026-07-31T00:00:00.000Z"
+    "updatedAt": "2026-08-18T08:08:20.448Z",
+    "technicalSpecs": "",
+    "englishTechnicalSpecs": "",
+    "arabicTechnicalSpecs": "",
+    "unit": "m2",
+    "discountPrice": null,
+    "stockQuantity": null,
+    "lowStockThreshold": 31,
+    "isActive": true,
+    "images": [
+      "/uploads/1787040492662-819917441.jpg"
+    ]
   },
   {
     "id": "dehbid-marble",

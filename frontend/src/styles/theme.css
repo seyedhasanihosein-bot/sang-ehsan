@@ -30,6 +30,9 @@
   --color-accent-soft: var(--color-gold-dark);
   --color-accent-contrast: var(--color-black-pure);
 
+  /* ----- Headings ----- */
+  --color-heading: #C9A227;
+
   /* ----- Links ----- */
   --color-link: var(--color-gold);
   --color-link-hover: var(--color-gold-light);

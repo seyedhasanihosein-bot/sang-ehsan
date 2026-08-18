@@ -1,64 +1,61 @@
-/* ===== Peyda Persian Font =====
-   Open-source SIL OFL license
-   https://github.com/font-store/PeydaFont
+/* ===== IRANYekan Persian Font =====
+   Premium Persian font family
 
    Font files must be placed in:
-   frontend/public/fonts/peyda/
+   frontend/public/fonts/iranyekan/
 
    Required files (woff2):
-   - PeydaWeb-Regular.woff2
-   - PeydaWeb-Medium.woff2
-   - PeydaWeb-SemiBold.woff2
-   - PeydaWeb-Bold.woff2
-   - PeydaWeb-ExtraBold.woff2
-   - PeydaWeb-Black.woff2
-
-   Download from: https://github.com/font-store/PeydaFont/releases
+   - IRANYekanWeb-Regular.woff2
+   - IRANYekanWeb-Medium.woff2
+   - IRANYekanWeb-SemiBold.woff2
+   - IRANYekanWeb-Bold.woff2
+   - IRANYekanWeb-ExtraBold.woff2
+   - IRANYekanWeb-Black.woff2
 */
 
 @font-face {
-  font-family: 'Peyda';
-  src: url('/fonts/peyda/PeydaWeb-Regular.woff2') format('woff2');
+  font-family: 'IRANYekan';
+  src: url('/fonts/iranyekan/IRANYekanWeb-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Peyda';
-  src: url('/fonts/peyda/PeydaWeb-Medium.woff2') format('woff2');
+  font-family: 'IRANYekan';
+  src: url('/fonts/iranyekan/IRANYekanWeb-Medium.woff2') format('woff2');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Peyda';
-  src: url('/fonts/peyda/PeydaWeb-SemiBold.woff2') format('woff2');
+  font-family: 'IRANYekan';
+  src: url('/fonts/iranyekan/IRANYekanWeb-SemiBold.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Peyda';
-  src: url('/fonts/peyda/PeydaWeb-Bold.woff2') format('woff2');
+  font-family: 'IRANYekan';
+  src: url('/fonts/iranyekan/IRANYekanWeb-Bold.woff2') format('woff2');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Peyda';
-  src: url('/fonts/peyda/PeydaWeb-ExtraBold.woff2') format('woff2');
+  font-family: 'IRANYekan';
+  src: url('/fonts/iranyekan/IRANYekanWeb-ExtraBold.woff2') format('woff2');
   font-weight: 800;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Peyda';
-  src: url('/fonts/peyda/PeydaWeb-Black.woff2') format('woff2');
+  font-family: 'IRANYekan';
+  src: url('/fonts/iranyekan/IRANYekanWeb-Black.woff2') format('woff2');
   font-weight: 900;
   font-style: normal;
   font-display: swap;

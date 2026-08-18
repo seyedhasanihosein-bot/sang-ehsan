@@ -43,7 +43,7 @@
   align-items: center;
   gap: 10px;
   color: var(--color-text);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: "IRANYekan", "Vazir", Tahoma, sans-serif;
   font-size: 1.05rem;
   text-decoration: none;
 }
@@ -260,7 +260,7 @@
   font-size: 1.8rem;
   font-weight: 700;
   color: var(--color-accent);
-  font-family: Georgia, serif;
+  font-family: "IRANYekan", "Vazir", Tahoma, sans-serif;
 }
 
 .admin-stat-card__icon {
@@ -671,7 +671,7 @@
   color: var(--color-accent-contrast);
   border-radius: 10px;
   place-items: center;
-  font-family: Georgia, serif;
+  font-family: "IRANYekan", "Vazir", Tahoma, sans-serif;
   font-size: 1.3rem;
   font-weight: 700;
   margin-bottom: 16px;
