@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Travertine stone texture">
+  <title>Travertine</title>
+  <defs>
+    <linearGradient id="trav-bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8dcc4"/>
+      <stop offset=".5" stop-color="#ddd0b5"/>
+      <stop offset="1" stop-color="#d4c4a6"/>
+    </linearGradient>
+    <filter id="trav-noise2">
+      <feTurbulence baseFrequency=".03 .06" numOctaves="4" seed="18" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 .5 0 0 0 0 .42 0 0 0 0 .35 0 0 0 .25 0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <filter id="trav-pit">
+      <feTurbulence baseFrequency=".08 .1" numOctaves="3" seed="33" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 .3 0 0 0 0 .25 0 0 0 0 .2 0 0 0 .15 0"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#trav-bg2)"/>
+  <rect width="1200" height="900" filter="url(#trav-noise2)" opacity=".5"/>
+  <rect width="1200" height="900" filter="url(#trav-pit)" opacity=".3"/>
+  <path d="M0 200c100-20 200-10 300-40s200-30 300-10 200 20 300-30 200-20 300-10" fill="none" stroke="#c8b894" stroke-opacity=".15" stroke-width="20"/>
+  <path d="M0 450c150-30 250-10 400-50s250-20 400-10 150 30 400-20" fill="none" stroke="#c0b08c" stroke-opacity=".12" stroke-width="25"/>
+  <path d="M0 700c200-20 300-40 500-30s300-10 400-50 200-10 300-20" fill="none" stroke="#d0c09c" stroke-opacity=".1" stroke-width="18"/>
+</svg>

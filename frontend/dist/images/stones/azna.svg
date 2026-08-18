@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Azna white crystal stone texture">
+  <title>Azna White Marble</title>
+  <defs>
+    <linearGradient id="marble-base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fafaf8"/>
+      <stop offset=".25" stop-color="#f7f6f3"/>
+      <stop offset=".5" stop-color="#f5f4f1"/>
+      <stop offset=".75" stop-color="#f6f4f0"/>
+      <stop offset="1" stop-color="#f8f6f3"/>
+    </linearGradient>
+    <linearGradient id="marble-sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset=".4" stop-color="#ffffff" stop-opacity=".08"/>
+      <stop offset=".6" stop-color="#f0efe8" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".18"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence baseFrequency=".8 .6" numOctaves="5" seed="3" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 0.92 0 0 0 0 0.91 0 0 0 0 0.89 0 0 0 0.06 0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <filter id="soft-veins" x="0" y="0" width="100%" height="100%">
+      <feTurbulence baseFrequency=".003 .015" numOctaves="3" seed="7" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 0.72 0 0 0 0 0.70 0 0 0 0 0.68 0 0 0 0.10 0"/>
+    </filter>
+    <filter id="diagonal-veins" x="0" y="0" width="100%" height="100%">
+      <feTurbulence baseFrequency=".0008 .04" numOctaves="4" seed="42" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 0.62 0 0 0 0 0.60 0 0 0 0 0.58 0 0 0 0.08 0"/>
+    </filter>
+    <filter id="polish" x="0" y="0" width="100%" height="100%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation=".3"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#marble-base)"/>
+  <rect width="1200" height="900" filter="url(#soft-veins)" opacity=".35"/>
+  <g opacity=".25" filter="url(#diagonal-veins)">
+    <rect width="1200" height="900" fill="#c8c4bc"/>
+  </g>
+  <g opacity=".18">
+    <path d="M-60 100c180-15 320 10 500-20s280 5 440-15 260 10 380-25" fill="none" stroke="#b8b4aa" stroke-opacity=".35" stroke-width="12"/>
+    <path d="M-40 190c200 10 340-15 520-8s300 12 460-5 240 15 380-12" fill="none" stroke="#c4c0b6" stroke-opacity=".25" stroke-width="8"/>
+    <path d="M-30 280c160-8 300 15 480-12s260 8 420-18 280 12 400-8" fill="none" stroke="#bcb8ae" stroke-opacity=".22" stroke-width="10"/>
+    <path d="M-50 370c220 12 340-18 520-10s310 14 450-8 250 10 400-14" fill="none" stroke="#c0bcb2" stroke-opacity=".20" stroke-width="7"/>
+    <path d="M-20 460c180-10 320 15 500-20s280 10 440-15 260 8 380-22" fill="none" stroke="#b4b0a6" stroke-opacity=".28" stroke-width="14"/>
+    <path d="M-40 550c200 8 340-12 520-18s310 15 460-8 240 12 400-16" fill="none" stroke="#c8c4ba" stroke-opacity=".18" stroke-width="6"/>
+    <path d="M-30 640c170-15 310 10 490-22s270 8 430-18 270 14 400-10" fill="none" stroke="#bcb8ae" stroke-opacity=".22" stroke-width="9"/>
+    <path d="M-20 730c200 10 340-15 520-8s300 12 460-5 240 15 380-12" fill="none" stroke="#c0bcb2" stroke-opacity=".20" stroke-width="8"/>
+    <path d="M-50 820c180-12 320 18 500-16s280 10 440-20 260 12 380-8" fill="none" stroke="#b8b4aa" stroke-opacity=".24" stroke-width="11"/>
+  </g>
+  <g opacity=".12">
+    <path d="M-40 140c250-10 370 15 550-18s320 10 480-22 280 12 400-8" fill="none" stroke="#d0ccc4" stroke-opacity=".30" stroke-width="4"/>
+    <path d="M-30 330c190-8 320 12 510-16s290 8 440-20 270 10 390-6" fill="none" stroke="#ccc8c0" stroke-opacity=".25" stroke-width="5"/>
+    <path d="M-20 510c210-14 350 8 530-20s310 12 460-15 250 8 410-18" fill="none" stroke="#d4d0c8" stroke-opacity=".22" stroke-width="4"/>
+    <path d="M-50 690c180-6 330 14 510-12s280 8 440-18 260 10 400-14" fill="none" stroke="#c8c4bc" stroke-opacity=".28" stroke-width="5"/>
+  </g>
+  <rect width="1200" height="900" fill="url(#marble-sheen)"/>
+  <rect width="1200" height="900" filter="url(#grain)" opacity=".35"/>
+</svg>

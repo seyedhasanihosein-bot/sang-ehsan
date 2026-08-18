@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Cream marble natural stone">
+  <defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f5efe0"/><stop offset=".5" stop-color="#e8dcc8"/><stop offset="1" stop-color="#d4c4a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#mbg)"/>
+  <g fill="none" stroke="#b8a88a" opacity=".4" stroke-linecap="round">
+    <path d="M-50 200c200-80 350 60 500-40 150-100 300 20 500-80" stroke-width="8"/>
+    <path d="M-30 450c180-60 320 80 480-30 160-110 310 30 500-60" stroke-width="6"/>
+    <path d="M-50 700c220-70 340 50 520-40 180-90 290 40 480-50" stroke-width="7"/>
+    <path d="M100 50c-20 150 40 300-30 450" stroke-width="4"/>
+    <path d="M600 50c-20 150 40 300-30 450" stroke-width="3" opacity=".5"/>
+  </g>
+</svg>

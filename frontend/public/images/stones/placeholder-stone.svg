@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Natural stone placeholder">
+  <title>Natural Stone</title>
+  <defs>
+    <linearGradient id="pl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2a32"/>
+      <stop offset=".5" stop-color="#3a3a42"/>
+      <stop offset="1" stop-color="#25252d"/>
+    </linearGradient>
+    <filter id="pl-noise">
+      <feTurbulence baseFrequency=".02 .05" numOctaves="4" seed="12" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 .4 0 0 0 0 .38 0 0 0 0 .35 0 0 0 .3 0"/>
+      <feBlend in="SourceGraphic" mode="overlay"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#pl-bg)"/>
+  <rect width="1200" height="900" filter="url(#pl-noise)" opacity=".5"/>
+  <g fill="#d4af37" text-anchor="middle" opacity=".6">
+    <text x="600" y="420" font-family="Georgia, serif" font-size="55" letter-spacing="12">STONE</text>
+    <text x="600" y="476" font-family="Arial, sans-serif" font-size="25" letter-spacing="7" opacity=".7">NATURAL STONE</text>
+  </g>
+</svg>

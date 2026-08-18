@@ -1,0 +1,239 @@
+{
+  "brand": {
+    "name": "سنگ احسان"
+  },
+  "navigation": {
+    "home": "خانه",
+    "catalog": "محصولات",
+    "about": "درباره ما",
+    "contact": "تماس با ما",
+    "admin": "مدیریت",
+    "quoteList": "لیست استعلام"
+  },
+  "product": {
+    "type": "نوع سنگ",
+    "color": "رنگ",
+    "origin": "مبدا",
+    "dimensions": "ابعاد",
+    "thickness": "ضخامت",
+    "finish": "نوع فرآوری",
+    "applications": "کاربردها",
+    "category": "دسته‌بندی",
+    "stoneType": "جنس سنگ",
+    "description": "توضیحات"
+  },
+  "status": {
+    "inStock": "موجود",
+    "outOfStock": "ناموجود",
+    "contactForPrice": "برای اطلاعات بیشتر با ما تماس بگیرید",
+    "premium": "ویژه"
+  },
+  "common": {
+    "loading": "در حال بارگذاری...",
+    "error": "خطایی رخ داد.",
+    "success": "عملیات با موفقیت انجام شد.",
+    "noProducts": "محصولی برای نمایش وجود ندارد.",
+    "selectLanguage": "انتخاب زبان",
+    "language": "زبان",
+    "menu": "منو"
+  },
+  "theme": {
+    "light": "حالت روز",
+    "dark": "حالت شب",
+    "toggle": "تغییر حالت نمایش",
+    "lightMode": "حالت روز",
+    "darkMode": "حالت شب",
+    "switchToLight": "تغییر به حالت روز",
+    "switchToDark": "تغییر به حالت شب"
+  },
+  "buttons": {
+    "addToQuote": "افزودن به استعلام",
+    "requestPrice": "استعلام قیمت",
+    "search": "جستجو",
+    "filter": "فیلتر",
+    "reset": "پاک‌سازی",
+    "viewDetails": "مشاهده جزئیات",
+    "save": "ذخیره",
+    "cancel": "انصراف",
+    "edit": "ویرایش",
+    "delete": "حذف",
+    "login": "ورود",
+    "logout": "خروج",
+    "addProduct": "افزودن محصول",
+    "updateProduct": "به‌روزرسانی محصول",
+    "sendRequest": "ارسال درخواست",
+    "viewProducts": "مشاهده محصولات",
+    "requestConsultation": "درخواست مشاوره",
+    "viewAll": "مشاهده همه",
+    "call": "تماس تلفنی",
+    "whatsapp": "پیام در واتساپ",
+    "backToProducts": "بازگشت به محصولات"
+  },
+  "placeholders": {
+    "searchProducts": "جستجو در محصولات...",
+    "selectCategory": "انتخاب دسته‌بندی",
+    "selectStoneType": "انتخاب نوع سنگ",
+    "selectColor": "انتخاب رنگ",
+    "selectStatus": "انتخاب وضعیت موجودی"
+  },
+  "form": {
+    "fullName": "نام و نام خانوادگی",
+    "phoneNumber": "شماره تماس",
+    "city": "شهر",
+    "message": "پیام",
+    "email": "ایمیل",
+    "requiredField": "تکمیل این فیلد الزامی است."
+  },
+  "admin": {
+    "loginTitle": "ورود به پنل مدیریت",
+    "dashboard": "داشبورد مدیریت",
+    "products": "محصولات",
+    "addProduct": "افزودن محصول",
+    "editProduct": "ویرایش محصول",
+    "deleteProduct": "حذف محصول",
+    "deleteConfirmation": "آیا از حذف این محصول مطمئن هستید؟",
+    "productName": "نام فارسی محصول",
+    "englishName": "نام انگلیسی محصول",
+    "arabicName": "نام عربی محصول",
+    "mainImage": "تصویر اصلی",
+    "galleryImages": "تصاویر گالری",
+    "featured": "محصول ویژه",
+    "username": "نام کاربری",
+    "password": "رمز عبور",
+    "ordersKicker": "پنل مدیریت",
+    "noOrders": "هیچ سفارشی ثبت نشده است.",
+    "viewOrder": "مشاهده سفارش"
+  },
+  "home": {
+    "heroKicker": "انتخاب معماران برای پروژه‌های ماندگار",
+    "heroTitle": "فروش تخصصی سنگ‌های ساختمانی لوکس",
+    "heroSubtitle": "عرضه سنگ لاشتر، ازنا، دهبید، مرمر و انواع اسلب‌های ساختمانی با کیفیت صادراتی",
+    "trust": {
+      "quality": "کیفیت ممتاز",
+      "luxuryProjects": "مناسب پروژه‌های لوکس",
+      "nationwideDelivery": "ارسال به سراسر کشور",
+      "expertConsultation": "مشاوره تخصصی"
+    },
+    "featuredKicker": "کالکشن منتخب",
+    "featuredTitle": "سنگ‌هایی برای معماری شاخص",
+    "whyKicker": "همراه پروژه شما",
+    "whyTitle": "انتخابی مطمئن، از سنگ تا اجرا",
+    "reasons": {
+      "projectSelection": {
+        "title": "انتخاب دقیق بر اساس پروژه",
+        "text": "سنگ مناسب را با توجه به سبک، کاربری و بودجه پروژه انتخاب کنید."
+      },
+      "realPhotos": {
+        "title": "تصاویر واقعی و مشخصات کامل",
+        "text": "جزئیات بافت، رنگ و فرآوری هر سنگ را شفاف بررسی کنید."
+      },
+      "consultation": {
+        "title": "مشاوره قبل از خرید",
+        "text": "برای انتخاب ابعاد، فرآوری و ترکیب مناسب، در کنار شما هستیم."
+      },
+      "forProfessionals": {
+        "title": "برای معماران و سازندگان",
+        "text": "پاسخ‌گوی نیاز پروژه‌های مسکونی، تجاری و هتلینگ لوکس."
+      },
+      "fastQuote": {
+        "title": "استعلام قیمت سریع",
+        "text": "در کوتاه‌ترین زمان، پیشنهاد متناسب با پروژه خود دریافت کنید."
+      }
+    },
+    "applicationsKicker": "کاربردهای لوکس",
+    "applicationsTitle": "سنگ طبیعی در جزئیات ماندگار معماری",
+    "applications": {
+      "flooring": "کف ساختمان",
+      "lobbyWall": "دیوار لابی",
+      "stairs": "پله و پاگرد",
+      "luxuryBathroom": "سرویس بهداشتی لوکس",
+      "countertops": "کانتر و میز",
+      "backlitFeatureWall": "دیوار شاخص با نورپردازی"
+    },
+    "ctaKicker": "مشاوره تخصصی",
+    "ctaTitle": "برای انتخاب بهترین سنگ پروژه خود، همین حالا مشاوره بگیرید."
+  },
+  "catalog": {
+    "kicker": "کالکشن سنگ طبیعی",
+    "title": "محصولات منتخب",
+    "subtitle": "اسلب و تایل‌های ممتاز برای پروژه‌های معماری، تجاری و مسکونی.",
+    "loadError": "بارگذاری محصولات با مشکل مواجه شد. اتصال سرور را بررسی کنید."
+  },
+  "productDetails": {
+    "loadError": "بارگذاری جزئیات محصول با مشکل مواجه شد.",
+    "relatedKicker": "کالکشن مرتبط",
+    "relatedTitle": "سنگ‌های منتخب دیگر"
+  },
+  "footer": {
+    "quickLinks": "دسترسی سریع",
+    "description": "تأمین‌کننده سنگ‌های طبیعی ممتاز برای فضاهای ماندگار و پروژه‌های لوکس.",
+    "contactInfo": "اطلاعات تماس"
+  },
+  "contact": {
+    "title": "تماس با سنگ احسان",
+    "subtitle": "برای مشاوره، استعلام قیمت و هماهنگی سفارش با ما در ارتباط باشید.",
+    "phone": "شماره تماس",
+    "ehsanPhone": "شماره سنگ احسان",
+    "salesManagerPhone": "شماره مدیر فروش",
+    "address": "آدرس",
+    "callNow": "تماس با سنگ احسان",
+    "viewOnMap": "مشاهده مسیر روی نقشه",
+    "supportText": "کارشناسان سنگ احسان آماده پاسخ‌گویی به شما هستند.",
+    "consultationText": "برای مشاوره انتخاب سنگ، استعلام قیمت و بررسی موجودی تماس بگیرید.",
+    "checkoutHelp": "برای هماهنگی سفارش یا دریافت مشاوره با سنگ احسان تماس بگیرید."
+  },
+  "price": {
+    "contactForInfo": "برای اطلاعات بیشتر با ما تماس بگیرید",
+    "contactForPrice": "برای اطلاعات بیشتر، استعلام قیمت و دریافت مشاوره با سنگ احسان تماس بگیرید.",
+    "finalAfterReview": "قیمت نهایی پس از بررسی سفارش و تماس با شما اعلام می‌شود.",
+    "call": "تماس",
+    "phone": "شماره تماس",
+    "requestInfo": "درخواست اطلاعات",
+    "submitInquiry": "ثبت درخواست"
+  },
+  "cart": {
+    "title": "سبد استعلام",
+    "kicker": "استعلام قیمت",
+    "adminOrders": "مدیریت سفارشات",
+    "cartEmpty": "سبد استعلام شما خالی است.",
+    "cartCannotBeEmpty": "سبد استعلام نمی‌تواند خالی باشد.",
+    "validationRequired": "نام، شماره تماس و شهر الزامی هستند.",
+    "clearCart": "پاک کردن سبد",
+    "removeFromCart": "حذف از سبد",
+    "continueShopping": "ادامه مشاهده محصولات",
+    "customerInfo": "اطلاعات مشتری",
+    "fullName": "نام و نام خانوادگی",
+    "phone": "شماره تماس",
+    "projectType": "نوع پروژه",
+    "message": "پیام",
+    "orderSummary": "خلاصه سفارش",
+    "items": "محصول",
+    "quantity": "تعداد",
+    "dimensions": "ابعاد",
+    "dimensionsRequired": "لطفاً ابعاد را وارد کنید.",
+    "thickness": "ضخامت",
+    "finishType": "نوع فرآوری",
+    "notes": "یادداشت",
+    "orderStatus": "وضعیت سفارش",
+    "subtotal": "جمع",
+    "contactForPrice": "جهت استعلام قیمت تماس بگیرید",
+    "increaseQuantity": "افزایش تعداد",
+    "decreaseQuantity": "کاهش تعداد",
+    "sendViaWhatsApp": "ارسال از طریق واتساپ",
+    "preferredContactMethod": "روش تماس ترجیحی",
+    "orderSubmitted": "سفارش شما با موفقیت ثبت شد.",
+    "addedToCart": "محصول به سبد اضافه شد."
+  },
+  "checkout": {
+    "kicker": "تکمیل سفارش",
+    "successText": "کارشناسان سنگ احسان در اسرع وقت با شما تماس خواهند گرفت."
+  },
+  "orderStatus": {
+    "pending": "در انتظار بررسی",
+    "contacted": "تماس گرفته شده",
+    "priced": "قیمت‌دهی شده",
+    "confirmed": "تایید شده",
+    "cancelled": "لغو شده",
+    "completed": "تکمیل شده"
+  }
+}

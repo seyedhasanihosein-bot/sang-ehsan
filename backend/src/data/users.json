@@ -1,0 +1,22 @@
+[
+  {
+    "id": "usr_super_admin",
+    "email": "admin@sangehsan.ir",
+    "passwordHash": "$2a$12$cnMQNS2aKM7OqNw4dms.3.ftsmn2AkeZ8UD.6d5J4jM/JBDS73wHe",
+    "fullName": "مدیر ارشد",
+    "role": "super_admin",
+    "isActive": true,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-08-12T16:03:18.087Z"
+  },
+  {
+    "id": "usr_admin",
+    "email": "admin2@sangehsan.ir",
+    "passwordHash": "PLACEHOLDER",
+    "fullName": "مدیر فروش",
+    "role": "admin",
+    "isActive": true,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  }
+]

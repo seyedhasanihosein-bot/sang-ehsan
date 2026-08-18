@@ -1,0 +1,5 @@
+{
+  "watch": ["src"],
+  "ignore": ["src/uploads/**", "src/data/**"],
+  "ext": "js,mjs,cjs,json"
+}

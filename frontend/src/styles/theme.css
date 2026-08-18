@@ -1,0 +1,64 @@
+:root {
+  /* ============================================================
+     Sang Ehsan — Black & Gold Luxury Theme
+     ============================================================ */
+  color-scheme: dark;
+
+  /* ----- Backgrounds ----- */
+  --color-bg: var(--color-black-pure);
+  --color-surface: var(--color-black-deep);
+  --color-surface-2: var(--color-black-soft);
+  --color-surface-3: var(--color-black-elevated);
+  --color-surface-elevated: var(--color-black-card);
+  --color-surface-strong: var(--color-black-deep);
+
+  /* ----- Text ----- */
+  --color-text: var(--color-gold-champagne);
+  --color-text-soft: var(--color-gold-pale);
+  --color-text-muted: var(--color-gold-dark);
+  --color-muted: var(--color-text-muted);
+
+  /* ----- Borders ----- */
+  --color-border: rgba(212, 175, 55, 0.15);
+  --color-border-strong: var(--color-gold-border);
+
+  /* ----- Accent / Primary ----- */
+  --color-primary: var(--color-gold);
+  --color-primary-strong: var(--color-gold-light);
+  --color-accent: var(--color-gold);
+  --color-accent-hover: var(--color-gold-light);
+  --color-accent-soft: var(--color-gold-dark);
+  --color-accent-contrast: var(--color-black-pure);
+
+  /* ----- Links ----- */
+  --color-link: var(--color-gold);
+  --color-link-hover: var(--color-gold-light);
+
+  /* ----- Status (monochrome-gold) ----- */
+  --color-success: #A09040;
+  --color-warning: var(--color-gold);
+  --color-danger: #A06050;
+
+  /* ----- Overlays ----- */
+  --color-overlay: var(--color-black-overlay);
+  --header-bg: var(--color-black-header);
+  --hero-overlay: rgba(0, 0, 0, 0.72);
+  --hero-text: var(--color-gold-champagne);
+  --hero-muted: var(--color-gold-pale);
+  --hero-text-shadow: 0 2px 16px rgba(0, 0, 0, 0.8), 0 0 60px rgba(255, 215, 0, 0.10);
+
+  /* ----- Legacy gold aliases ----- */
+  --color-gold: var(--color-gold);
+  --color-gold-light: var(--color-gold-light);
+  --color-gold-dark: var(--color-gold-dark);
+  --color-navy: var(--color-black-soft);
+  --color-navy-dark: var(--color-black-deep);
+  --color-navy-light: var(--color-black-elevated);
+
+  /* ----- Theme-independent ----- */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 180ms;
+  --duration-normal: 350ms;
+  --duration-slow: 600ms;
+}

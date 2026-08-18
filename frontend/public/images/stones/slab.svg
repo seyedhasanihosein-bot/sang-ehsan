@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Stone slab texture">
+  <title>Stone Slab</title>
+  <defs>
+    <linearGradient id="slab-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d4c8b8"/>
+      <stop offset=".5" stop-color="#c8bca8"/>
+      <stop offset="1" stop-color="#bcb098"/>
+    </linearGradient>
+    <filter id="slab-noise">
+      <feTurbulence baseFrequency=".025 .05" numOctaves="4" seed="30" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 .4 0 0 0 0 .38 0 0 0 0 .35 0 0 0 .25 0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <filter id="slab-vein">
+      <feTurbulence baseFrequency=".0018 .045" numOctaves="4" seed="54" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 .5 0 0 0 0 .48 0 0 0 0 .45 0 0 0 .15 0"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#slab-bg)"/>
+  <rect width="1200" height="900" filter="url(#slab-noise)" opacity=".5"/>
+  <rect width="1200" height="900" filter="url(#slab-vein)" opacity=".3"/>
+  <path d="M0 150c200-30 350-10 500-40s200-20 350-10 200 15 350-20" fill="none" stroke="#b0a490" stroke-opacity=".15" stroke-width="15"/>
+  <path d="M0 380c150 10 280-15 420-25s180-45 360-10 200 15 420-25" fill="none" stroke="#a89884" stroke-opacity=".1" stroke-width="10"/>
+  <path d="M0 600c250-20 300-10 550-35s250 15 400-10 150-15 250-10" fill="none" stroke="#b0a490" stroke-opacity=".08" stroke-width="8"/>
+</svg>

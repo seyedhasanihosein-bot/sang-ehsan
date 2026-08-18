@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-label="Sang Ehsan stone showroom">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2a2218"/><stop offset=".5" stop-color="#4a3828"/><stop offset="1" stop-color="#1a1410"/>
+    </linearGradient>
+    <linearGradient id="slab" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#8a7a6a"/><stop stop-color="#6a5a4a" offset="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#sbg)"/>
+  <!-- Showroom wall -->
+  <rect x="50" y="50" width="1400" height="650" rx="4" fill="#3a2a1a"/>
+  <!-- Stone slabs on wall -->
+  <rect x="100" y="100" width="280" height="550" rx="2" fill="#7a6a5a" opacity=".8"/>
+  <rect x="105" y="105" width="270" height="540" rx="2" fill="#8a7a6a" opacity=".6"/>
+  <g fill="none" stroke="#5a4a3a" opacity=".4">
+    <path d="M120 200c60-20 100 30 160-10" stroke-width="4"/>
+    <path d="M130 400c50-15 90 20 150-5" stroke-width="3"/>
+  </g>
+  <rect x="420" y="100" width="280" height="550" rx="2" fill="#5a5a5a" opacity=".8"/>
+  <rect x="425" y="105" width="270" height="540" rx="2" fill="#6a6a6a" opacity=".6"/>
+  <g fill="none" stroke="#3a3a3a" opacity=".5">
+    <path d="M440 200c60-15 100 25 160-8" stroke-width="4"/>
+    <path d="M450 450c50-10 90 15 150-5" stroke-width="3"/>
+  </g>
+  <rect x="740" y="100" width="280" height="550" rx="2" fill="#9a8a7a" opacity=".8"/>
+  <rect x="745" y="105" width="270" height="540" rx="2" fill="#b0a090" opacity=".6"/>
+  <g fill="none" stroke="#7a6a5a" opacity=".4">
+    <path d="M760 200c60-20 100 30 160-10" stroke-width="4"/>
+    <path d="M770 400c50-15 90 20 150-5" stroke-width="3"/>
+  </g>
+  <rect x="1060" y="100" width="280" height="550" rx="2" fill="#3a4a3a" opacity=".8"/>
+  <rect x="1065" y="105" width="270" height="540" rx="2" fill="#4a5a4a" opacity=".6"/>
+  <g fill="none" stroke="#2a3a2a" opacity=".5">
+    <path d="M1080 200c60-15 100 25 160-8" stroke-width="4"/>
+    <path d="M1090 450c50-10 90 15 150-5" stroke-width="3"/>
+  </g>
+  <!-- Floor -->
+  <rect x="0" y="710" width="1500" height="290" fill="#4a3a2a"/>
+  <g fill="none" stroke="#5a4a3a" stroke-width="2" opacity=".3">
+    <line x1="0" y1="750" x2="1500" y2="750"/>
+    <line x1="0" y1="810" x2="1500" y2="810"/>
+    <line x1="0" y1="870" x2="1500" y2="870"/>
+    <line x1="0" y1="930" x2="1500" y2="930"/>
+  </g>
+  <!-- Brand text -->
+  <g fill="#f0e8d8" text-anchor="middle" opacity=".9">
+    <text x="750" y="480" font-family="Georgia, serif" font-size="65" letter-spacing="15">SANG EHSAN</text>
+    <text x="750" y="540" font-family="Arial, sans-serif" font-size="28" letter-spacing="10" opacity=".7">NATURAL STONE SHOWROOM</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Porcelain slab natural stone">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#e8e4e0"/><stop offset=".5" stop-color="#d0ccc8"/><stop offset="1" stop-color="#b8b4b0"/>
+    </linearGradient>
+    <pattern id="pvein" width="200" height="900" patternUnits="userSpaceOnUse">
+      <path d="M100 0Q120 300 80 600T100 900" fill="none" stroke="#a09890" stroke-width="3" opacity=".3"/>
+      <path d="M150 0Q170 400 130 700T150 900" fill="none" stroke="#c0b8b0" stroke-width="2" opacity=".2"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#pbg)"/>
+  <rect width="1200" height="900" fill="url(#pvein)"/>
+  <g fill="none" stroke="#a09890" opacity=".2">
+    <path d="M300 0Q320 200 280 400T300 900" stroke-width="4"/>
+    <path d="M700 0Q680 300 720 600T700 900" stroke-width="3"/>
+    <path d="M1050 0Q1070 250 1030 500T1050 900" stroke-width="5"/>
+  </g>
+</svg>

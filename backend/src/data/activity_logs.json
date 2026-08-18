@@ -1,0 +1,28 @@
+[
+  {
+    "id": "log_d5f19669-6e0d-4641-8ac4-c8809fe88ee0",
+    "adminId": "usr_super_admin",
+    "adminName": "مدیر ارشد",
+    "adminEmail": "admin@sangehsan.ir",
+    "action": "delete_product",
+    "entity": "product",
+    "details": {
+      "productId": "prod_4c9d1b8d-a54e-4874-a73f-edac10659abe",
+      "name": "سید حسین "
+    },
+    "timestamp": "2026-08-16T08:01:21.092Z"
+  },
+  {
+    "id": "log_571c7fee-ae52-4084-ae38-b624432a79dc",
+    "adminId": "usr_super_admin",
+    "adminName": "مدیر ارشد",
+    "adminEmail": "admin@sangehsan.ir",
+    "action": "create_product",
+    "entity": "product",
+    "details": {
+      "productId": "prod_4c9d1b8d-a54e-4874-a73f-edac10659abe",
+      "name": "سید حسین "
+    },
+    "timestamp": "2026-08-16T07:54:31.356Z"
+  }
+]

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title description">
+  <title id="title">Sang Ehsan stone placeholder</title>
+  <desc id="description">An abstract natural stone surface in burnt brown and cream.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#24211f"/>
+      <stop offset=".52" stop-color="#71685d"/>
+      <stop offset="1" stop-color="#1b1918"/>
+    </linearGradient>
+    <filter id="texture">
+      <feTurbulence baseFrequency=".013 .06" numOctaves="4" seed="12" type="fractalNoise"/>
+      <feColorMatrix values=".9 0 0 0 .05 .8 0 0 0 .04 .7 0 0 0 .02 0 0 0 .28 0"/>
+      <feBlend in="SourceGraphic" mode="overlay"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#base)"/>
+  <rect width="1200" height="900" filter="url(#texture)" opacity=".62"/>
+  <path d="M-60 750C160 598 221 686 398 490S597 317 744 362s197 43 516-221" fill="none" stroke="#8f5f41" stroke-opacity=".62" stroke-width="9"/>
+  <path d="M-20 687c217-110 329-23 482-254S671 271 805 296s210 11 441-180" fill="none" stroke="#f1e6c8" stroke-opacity=".52" stroke-width="4"/>
+  <path d="M113 925c107-202 293-183 408-346s144-264 364-316c143-34 213-145 343-257" fill="none" stroke="#161414" stroke-opacity=".63" stroke-width="26"/>
+  <g fill="#f5f0e6" text-anchor="middle">
+    <text x="600" y="420" font-family="Georgia, serif" font-size="55" letter-spacing="12">SANG EHSAN</text>
+    <text x="600" y="476" font-family="Arial, sans-serif" font-size="25" letter-spacing="7" opacity=".82">NATURAL STONE</text>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Black granite natural stone">
+  <defs>
+    <radialGradient id="gbg" cx=".5" cy=".5" r=".8">
+      <stop stop-color="#3a3a3a"/><stop offset=".6" stop-color="#1a1a1a"/><stop offset="1" stop-color="#0a0a0a"/>
+    </radialGradient>
+    <filter id="gtexture">
+      <feTurbulence baseFrequency=".04" numOctaves="5" seed="7" type="fractalNoise"/>
+      <feColorMatrix values=".5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 0 0 0 .3 0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#gbg)"/>
+  <rect width="1200" height="900" filter="url(#gtexture)" opacity=".6"/>
+  <g fill="#888" opacity=".25">
+    <circle cx="120" cy="200" r="3"/><circle cx="350" cy="150" r="2"/><circle cx="500" cy="400" r="4"/>
+    <circle cx="700" cy="250" r="2"/><circle cx="900" cy="500" r="3"/><circle cx="1050" cy="180" r="2"/>
+    <circle cx="200" cy="700" r="3"/><circle cx="600" cy="650" r="4"/><circle cx="850" cy="780" r="2"/>
+  </g>
+  <g fill="none" stroke="#555" stroke-width="1" opacity=".15">
+    <path d="M0 100h1200M0 300h1200M0 500h1200M0 700h1200"/>
+  </g>
+</svg>

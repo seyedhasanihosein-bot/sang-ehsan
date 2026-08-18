@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Onyx marble stone texture">
+  <title>Onyx Marble</title>
+  <defs>
+    <radialGradient id="onyx-bg2" cx="50%" cy="50%" r="70%">
+      <stop offset="0" stop-color="#f0d68a"/>
+      <stop offset=".3" stop-color="#d4a843"/>
+      <stop offset=".6" stop-color="#b8932e"/>
+      <stop offset=".85" stop-color="#8a6e22"/>
+      <stop offset="1" stop-color="#5c4a16"/>
+    </radialGradient>
+    <filter id="onyx-vein2">
+      <feTurbulence baseFrequency=".0015 .06" numOctaves="5" seed="72" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 .75 0 0 0 0 .6 0 0 0 0 .35 0 0 0 .35 0"/>
+    </filter>
+    <filter id="onyx-glow2">
+      <feTurbulence baseFrequency=".02 .04" numOctaves="3" seed="22" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 .9 0 0 0 0 .8 0 0 0 0 .5 0 0 0 .12 0"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#onyx-bg2)"/>
+  <rect width="1200" height="900" filter="url(#onyx-vein2)" opacity=".55"/>
+  <rect width="1200" height="900" filter="url(#onyx-glow2)" opacity=".25"/>
+  <path d="M0 180c300-80 400-40 600-120s200 40 300-60 150-20 300-70" fill="none" stroke="#f5e2a0" stroke-opacity=".3" stroke-width="22"/>
+  <path d="M0 400c200-70 350-20 500-90s250 20 400-50 150-10 300-40" fill="none" stroke="#e8c84a" stroke-opacity=".2" stroke-width="14"/>
+  <path d="M0 650c250-50 300-15 550-70s200 30 350-30 150-10 300-40" fill="none" stroke="#f0d060" stroke-opacity=".15" stroke-width="10"/>
+  <ellipse cx="600" cy="450" rx="360" ry="240" fill="none" stroke="#f5e8a0" stroke-opacity=".06" stroke-width="5"/>
+  <ellipse cx="600" cy="450" rx="240" ry="160" fill="none" stroke="#f5e8a0" stroke-opacity=".04" stroke-width="3"/>
+</svg>

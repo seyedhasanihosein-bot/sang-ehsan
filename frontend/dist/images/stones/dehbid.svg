@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Dehbid cream marble stone texture">
+  <title>Dehbid Cream Marble</title>
+  <defs>
+    <linearGradient id="cream-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5efe6"/>
+      <stop offset=".4" stop-color="#f0e8da"/>
+      <stop offset=".7" stop-color="#ede3d0"/>
+      <stop offset="1" stop-color="#e8dcc8"/>
+    </linearGradient>
+    <filter id="cream-noise">
+      <feTurbulence baseFrequency=".018 .045" numOctaves="4" seed="14" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .2 0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <filter id="cream-vein">
+      <feTurbulence baseFrequency=".0015 .05" numOctaves="4" seed="38" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 .6 0 0 0 0 .55 0 0 0 0 .5 0 0 0 .15 0"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#cream-bg)"/>
+  <rect width="1200" height="900" filter="url(#cream-noise)" opacity=".5"/>
+  <rect width="1200" height="900" filter="url(#cream-vein)" opacity=".35"/>
+  <path d="M0 180c200-40 350-20 500-60s200-30 350-10 200 30 350-20" fill="none" stroke="#d4c8b0" stroke-opacity=".2" stroke-width="16"/>
+  <path d="M0 420c150 15 280-25 420-35s180-50 360-15 200 25 420-35" fill="none" stroke="#c8bc9c" stroke-opacity=".15" stroke-width="10"/>
+  <path d="M0 650c250-30 300-15 550-50s250 25 400-10 150-20 250-15" fill="none" stroke="#d0c4a4" stroke-opacity=".12" stroke-width="8"/>
+</svg>

@@ -1,0 +1,239 @@
+{
+  "brand": {
+    "name": "أحسان ستون"
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "catalog": "المنتجات",
+    "about": "من نحن",
+    "contact": "اتصل بنا",
+    "admin": "الإدارة",
+    "quoteList": "قائمة طلب الأسعار"
+  },
+  "product": {
+    "type": "النوع",
+    "color": "اللون",
+    "origin": "المنشأ",
+    "dimensions": "الأبعاد",
+    "thickness": "السماكة",
+    "finish": "التشطيب",
+    "applications": "الاستخدامات",
+    "category": "الفئة",
+    "stoneType": "نوع الحجر",
+    "description": "الوصف"
+  },
+  "status": {
+    "inStock": "متوفر",
+    "outOfStock": "غير متوفر",
+    "contactForPrice": "اتصل بنا لمزيد من المعلومات",
+    "premium": "فاخر"
+  },
+  "common": {
+    "loading": "جارٍ التحميل...",
+    "error": "حدث خطأ.",
+    "success": "تمت العملية بنجاح.",
+    "noProducts": "لا توجد منتجات للعرض.",
+    "selectLanguage": "اختر اللغة",
+    "language": "اللغة",
+    "menu": "القائمة"
+  },
+  "theme": {
+    "light": "الوضع النهاري",
+    "dark": "الوضع الليلي",
+    "toggle": "تغيير وضع العرض",
+    "lightMode": "الوضع النهاري",
+    "darkMode": "الوضع الليلي",
+    "switchToLight": "التبديل إلى الوضع النهاري",
+    "switchToDark": "التبديل إلى الوضع الليلي"
+  },
+  "buttons": {
+    "addToQuote": "أضف إلى الطلب",
+    "requestPrice": "اطلب السعر",
+    "search": "بحث",
+    "filter": "تصفية",
+    "reset": "إعادة تعيين",
+    "viewDetails": "عرض التفاصيل",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "addProduct": "إضافة منتج",
+    "updateProduct": "تحديث المنتج",
+    "sendRequest": "إرسال الطلب",
+    "viewProducts": "عرض المنتجات",
+    "requestConsultation": "اطلب استشارة",
+    "viewAll": "عرض الكل",
+    "call": "اتصل بنا",
+    "whatsapp": "واتساب",
+    "backToProducts": "العودة إلى المنتجات"
+  },
+  "placeholders": {
+    "searchProducts": "ابحث في المنتجات...",
+    "selectCategory": "اختر الفئة",
+    "selectStoneType": "اختر نوع الحجر",
+    "selectColor": "اختر اللون",
+    "selectStatus": "اختر حالة المخزون"
+  },
+  "form": {
+    "fullName": "الاسم الكامل",
+    "phoneNumber": "رقم الهاتف",
+    "city": "المدينة",
+    "message": "الرسالة",
+    "email": "البريد الإلكتروني",
+    "requiredField": "هذا الحقل مطلوب."
+  },
+  "admin": {
+    "loginTitle": "تسجيل دخول الإدارة",
+    "dashboard": "لوحة التحكم",
+    "products": "المنتجات",
+    "addProduct": "إضافة منتج",
+    "editProduct": "تعديل المنتج",
+    "deleteProduct": "حذف المنتج",
+    "deleteConfirmation": "هل أنت متأكد من حذف هذا المنتج؟",
+    "productName": "اسم المنتج بالفارسية",
+    "englishName": "اسم المنتج بالإنجليزية",
+    "arabicName": "اسم المنتج بالعربية",
+    "mainImage": "الصورة الرئيسية",
+    "galleryImages": "صور المعرض",
+    "featured": "منتج مميز",
+    "username": "اسم المستخدم",
+    "password": "كلمة المرور",
+    "ordersKicker": "لوحة الإدارة",
+    "noOrders": "لم يتم تسجيل أي طلبات.",
+    "viewOrder": "عرض الطلب"
+  },
+  "home": {
+    "heroKicker": "اختيار المعماريين للمشاريع الخالدة",
+    "heroTitle": "متخصصون في أحجار البناء الفاخرة",
+    "heroSubtitle": "حجر لاشتر وأزنا ودهبيد والأونيكس وألواح معمارية فاخرة بجودة تصديرية.",
+    "trust": {
+      "quality": "جودة استثنائية",
+      "luxuryProjects": "للمشاريع الفاخرة",
+      "nationwideDelivery": "توصيل إلى جميع المناطق",
+      "expertConsultation": "استشارة متخصصة"
+    },
+    "featuredKicker": "مجموعة مختارة",
+    "featuredTitle": "حجر لمعمار مميز",
+    "whyKicker": "شريك مشروعك",
+    "whyTitle": "اختيار موثوق، من الحجر إلى التنفيذ",
+    "reasons": {
+      "projectSelection": {
+        "title": "اختيار دقيق حسب المشروع",
+        "text": "اختر الحجر وفق أسلوب المشروع واستخدامه وميزانيته."
+      },
+      "realPhotos": {
+        "title": "صور حقيقية ومواصفات كاملة",
+        "text": "راجع تفاصيل الملمس واللون والتشطيب بوضوح."
+      },
+      "consultation": {
+        "title": "استشارة قبل الشراء",
+        "text": "نساعدك في اختيار المقاسات والتشطيب والتنسيق المناسب."
+      },
+      "forProfessionals": {
+        "title": "للمعماريين والمطورين",
+        "text": "جاهزون لمشاريع سكنية وتجارية وفندقية فاخرة."
+      },
+      "fastQuote": {
+        "title": "طلب سعر سريع",
+        "text": "احصل على عرض مناسب لمشروعك في أقصر وقت."
+      }
+    },
+    "applicationsKicker": "استخدامات فاخرة",
+    "applicationsTitle": "الحجر الطبيعي في التفاصيل المعمارية الخالدة",
+    "applications": {
+      "flooring": "أرضيات المباني",
+      "lobbyWall": "جدران الردهة",
+      "stairs": "السلالم والبسطات",
+      "luxuryBathroom": "حمامات فاخرة",
+      "countertops": "كاونترات وطاولات",
+      "backlitFeatureWall": "جدران مميزة بإضاءة خلفية"
+    },
+    "ctaKicker": "استشارة متخصصة",
+    "ctaTitle": "اختر أفضل حجر لمشروعك. تواصل معنا اليوم."
+  },
+  "catalog": {
+    "kicker": "مجموعة الحجر الطبيعي",
+    "title": "منتجات مختارة",
+    "subtitle": "ألواح وبلاط فاخر للمشاريع المعمارية والتجارية والسكنية.",
+    "loadError": "تعذر تحميل المنتجات. تحقق من اتصال الخادم."
+  },
+  "productDetails": {
+    "loadError": "تعذر تحميل تفاصيل المنتج.",
+    "relatedKicker": "مجموعة ذات صلة",
+    "relatedTitle": "أحجار مختارة أخرى"
+  },
+  "footer": {
+    "quickLinks": "روابط سريعة",
+    "description": "توريد أحجار طبيعية فاخرة للمساحات الخالدة والمشاريع الراقية.",
+    "contactInfo": "معلومات الاتصال"
+  },
+  "contact": {
+    "title": "اتصل بسنگ إحسان",
+    "subtitle": "تواصل معنا للاستشارة، الاستعلام عن الأسعار، وتنسيق الطلبات.",
+    "phone": "رقم الهاتف",
+    "ehsanPhone": "رقم سنگ إحسان",
+    "salesManagerPhone": "رقم مدير المبيعات",
+    "address": "العنوان",
+    "callNow": "اتصل بسنگ إحسان",
+    "viewOnMap": "عرض على الخريطة",
+    "supportText": "فريق سنگ إحسان جاهز لمساعدتك.",
+    "consultationText": "اتصل بنا لاختيار الحجر، الاستعلام عن السعر، ومعرفة التوفر.",
+    "checkoutHelp": "لتنسيق الطلب أو الحصول على استشارة، اتصل بسنگ إحسان."
+  },
+  "price": {
+    "contactForInfo": "اتصل بنا لمزيد من المعلومات",
+    "contactForPrice": "لمزيد من المعلومات، الاستعلام عن السعر، والحصول على استشارة، يرجى الاتصال بسنگ إحسان.",
+    "finalAfterReview": "سيتم تحديد السعر النهائي بعد مراجعة طلبك والتواصل معك.",
+    "call": "اتصال",
+    "phone": "الهاتف",
+    "requestInfo": "طلب معلومات",
+    "submitInquiry": "إرسال الطلب"
+  },
+  "cart": {
+    "title": "سلة طلب الأسعار",
+    "kicker": "طلب عرض سعر",
+    "adminOrders": "إدارة الطلبات",
+    "cartEmpty": "سلة طلب الأسعار فارغة.",
+    "cartCannotBeEmpty": "لا يمكن أن تكون السلة فارغة.",
+    "validationRequired": "الاسم ورقم الهاتف والمدينة مطلوبة.",
+    "clearCart": "مسح السلة",
+    "removeFromCart": "إزالة من السلة",
+    "continueShopping": "متابعة التصفح",
+    "customerInfo": "معلومات العميل",
+    "fullName": "الاسم الكامل",
+    "phone": "رقم الهاتف",
+    "projectType": "نوع المشروع",
+    "message": "رسالة",
+    "orderSummary": "ملخص الطلب",
+    "items": "منتج",
+    "quantity": "الكمية",
+    "dimensions": "الأبعاد",
+    "dimensionsRequired": "يرجى إدخال الأبعاد.",
+    "thickness": "السماكة",
+    "finishType": "نوع التشطيب",
+    "notes": "ملاحظات",
+    "orderStatus": "حالة الطلب",
+    "subtotal": "المجموع",
+    "contactForPrice": "اتصل للحصول على السعر",
+    "increaseQuantity": "زيادة الكمية",
+    "decreaseQuantity": "تقليل الكمية",
+    "sendViaWhatsApp": "إرسال عبر واتساب",
+    "preferredContactMethod": "طريقة الاتصال المفضلة",
+    "orderSubmitted": "تم تقديم طلبك بنجاح.",
+    "addedToCart": "تمت إضافة المنتج إلى السلة."
+  },
+  "checkout": {
+    "kicker": "إتمام الطلب",
+    "successText": "سيتواصل معك خبراء سنگ احسان في أقرب وقت."
+  },
+  "orderStatus": {
+    "pending": "قيد المراجعة",
+    "contacted": "تم الاتصال",
+    "priced": "تم التسعير",
+    "confirmed": "مؤكد",
+    "cancelled": "ملغي",
+    "completed": "مكتمل"
+  }
+}

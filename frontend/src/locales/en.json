@@ -1,0 +1,239 @@
+{
+  "brand": {
+    "name": "Ehsan Stone"
+  },
+  "navigation": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "about": "About Us",
+    "contact": "Contact",
+    "admin": "Admin",
+    "quoteList": "Quote List"
+  },
+  "product": {
+    "type": "Type",
+    "color": "Color",
+    "origin": "Origin",
+    "dimensions": "Dimensions",
+    "thickness": "Thickness",
+    "finish": "Finish",
+    "applications": "Applications",
+    "category": "Category",
+    "stoneType": "Stone Type",
+    "description": "Description"
+  },
+  "status": {
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock",
+    "contactForPrice": "Contact us for more information",
+    "premium": "Premium"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong.",
+    "success": "The operation was completed successfully.",
+    "noProducts": "There are no products to display.",
+    "selectLanguage": "Select language",
+    "language": "Language",
+    "menu": "Menu"
+  },
+  "theme": {
+    "light": "Light mode",
+    "dark": "Dark mode",
+    "toggle": "Toggle theme",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+  "buttons": {
+    "addToQuote": "Add to Quote",
+    "requestPrice": "Request Price",
+    "search": "Search",
+    "filter": "Filter",
+    "reset": "Reset",
+    "viewDetails": "View Details",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "login": "Log In",
+    "logout": "Log Out",
+    "addProduct": "Add Product",
+    "updateProduct": "Update Product",
+    "sendRequest": "Send Request",
+    "viewProducts": "View Products",
+    "requestConsultation": "Request Consultation",
+    "viewAll": "View All",
+    "call": "Call Us",
+    "whatsapp": "WhatsApp",
+    "backToProducts": "Back to Products"
+  },
+  "placeholders": {
+    "searchProducts": "Search products...",
+    "selectCategory": "Select category",
+    "selectStoneType": "Select stone type",
+    "selectColor": "Select color",
+    "selectStatus": "Select stock status"
+  },
+  "form": {
+    "fullName": "Full Name",
+    "phoneNumber": "Phone Number",
+    "city": "City",
+    "message": "Message",
+    "email": "Email",
+    "requiredField": "This field is required."
+  },
+  "admin": {
+    "loginTitle": "Admin Login",
+    "dashboard": "Admin Dashboard",
+    "products": "Products",
+    "addProduct": "Add Product",
+    "editProduct": "Edit Product",
+    "deleteProduct": "Delete Product",
+    "deleteConfirmation": "Are you sure you want to delete this product?",
+    "productName": "Persian Product Name",
+    "englishName": "English Product Name",
+    "arabicName": "Arabic Product Name",
+    "mainImage": "Main Image",
+    "galleryImages": "Gallery Images",
+    "featured": "Featured Product",
+    "username": "Username",
+    "password": "Password",
+    "ordersKicker": "Admin Panel",
+    "noOrders": "No orders have been placed.",
+    "viewOrder": "View Order"
+  },
+  "home": {
+    "heroKicker": "The Architect’s Choice for Enduring Projects",
+    "heroTitle": "Specialists in Luxury Building Stone",
+    "heroSubtitle": "Laashtar, Azna, Dehbid, onyx, and premium architectural slabs with export-quality selection.",
+    "trust": {
+      "quality": "Exceptional Quality",
+      "luxuryProjects": "For Luxury Projects",
+      "nationwideDelivery": "Nationwide Delivery",
+      "expertConsultation": "Expert Consultation"
+    },
+    "featuredKicker": "Curated Collection",
+    "featuredTitle": "Stone for Distinctive Architecture",
+    "whyKicker": "Your Project Partner",
+    "whyTitle": "A Confident Choice, From Stone to Installation",
+    "reasons": {
+      "projectSelection": {
+        "title": "Project-Led Selection",
+        "text": "Choose stone according to the style, use, and budget of your project."
+      },
+      "realPhotos": {
+        "title": "Real Images, Full Specifications",
+        "text": "Review texture, color, and finish details with clarity."
+      },
+      "consultation": {
+        "title": "Pre-Purchase Consultation",
+        "text": "We help you select the right dimensions, finish, and combination."
+      },
+      "forProfessionals": {
+        "title": "For Architects and Builders",
+        "text": "Prepared for luxury residential, commercial, and hospitality projects."
+      },
+      "fastQuote": {
+        "title": "Fast Price Requests",
+        "text": "Receive a proposal tailored to your project without delay."
+      }
+    },
+    "applicationsKicker": "Luxury Applications",
+    "applicationsTitle": "Natural Stone in Enduring Architectural Details",
+    "applications": {
+      "flooring": "Building Flooring",
+      "lobbyWall": "Lobby Walls",
+      "stairs": "Stairs and Landings",
+      "luxuryBathroom": "Luxury Bathrooms",
+      "countertops": "Counters and Tables",
+      "backlitFeatureWall": "Backlit Feature Walls"
+    },
+    "ctaKicker": "Expert Consultation",
+    "ctaTitle": "Choose the finest stone for your project. Speak with us today."
+  },
+  "catalog": {
+    "kicker": "Natural Stone Collection",
+    "title": "Selected Products",
+    "subtitle": "Premium slabs and tiles for architectural, commercial, and residential projects.",
+    "loadError": "Products could not be loaded. Check the server connection."
+  },
+  "productDetails": {
+    "loadError": "Product details could not be loaded.",
+    "relatedKicker": "Related Collection",
+    "relatedTitle": "More Selected Stones"
+  },
+  "footer": {
+    "quickLinks": "Quick links",
+    "description": "Premium natural stone supply for enduring spaces and luxury projects.",
+    "contactInfo": "Contact Information"
+  },
+  "contact": {
+    "title": "Contact Sang Ehsan",
+    "subtitle": "Get in touch for consultation, price inquiry, and order coordination.",
+    "phone": "Phone",
+    "ehsanPhone": "Sang Ehsan Phone",
+    "salesManagerPhone": "Sales Manager Phone",
+    "address": "Address",
+    "callNow": "Call Sang Ehsan",
+    "viewOnMap": "View on Map",
+    "supportText": "The Sang Ehsan team is ready to help you.",
+    "consultationText": "Call us for stone selection advice, price inquiry, and stock availability.",
+    "checkoutHelp": "For order coordination or consultation, contact Sang Ehsan."
+  },
+  "price": {
+    "contactForInfo": "Contact us for more information",
+    "contactForPrice": "For more information, price inquiry, and consultation, please contact Sang Ehsan.",
+    "finalAfterReview": "Final price will be provided after reviewing your order and contacting you.",
+    "call": "Call",
+    "phone": "Phone",
+    "requestInfo": "Request information",
+    "submitInquiry": "Submit inquiry"
+  },
+  "cart": {
+    "title": "Quote Cart",
+    "kicker": "Price Inquiry",
+    "adminOrders": "Order Management",
+    "cartEmpty": "Your quote cart is empty.",
+    "cartCannotBeEmpty": "Your cart cannot be empty.",
+    "validationRequired": "Name, phone, and city are required.",
+    "clearCart": "Clear Cart",
+    "removeFromCart": "Remove from cart",
+    "continueShopping": "Continue Shopping",
+    "customerInfo": "Customer Information",
+    "fullName": "Full Name",
+    "phone": "Phone",
+    "projectType": "Project Type",
+    "message": "Message",
+    "orderSummary": "Order Summary",
+    "items": "items",
+    "quantity": "Quantity",
+    "dimensions": "Dimensions",
+    "dimensionsRequired": "Please enter dimensions.",
+    "thickness": "Thickness",
+    "finishType": "Finish Type",
+    "notes": "Notes",
+    "orderStatus": "Order Status",
+    "subtotal": "Subtotal",
+    "contactForPrice": "Contact for price",
+    "increaseQuantity": "Increase quantity",
+    "decreaseQuantity": "Decrease quantity",
+    "sendViaWhatsApp": "Send via WhatsApp",
+    "preferredContactMethod": "Preferred Contact Method",
+    "orderSubmitted": "Your order has been submitted.",
+    "addedToCart": "Product added to cart."
+  },
+  "checkout": {
+    "kicker": "Complete Order",
+    "successText": "Sang Ehsan experts will contact you shortly."
+  },
+  "orderStatus": {
+    "pending": "Pending",
+    "contacted": "Contacted",
+    "priced": "Priced",
+    "confirmed": "Confirmed",
+    "cancelled": "Cancelled",
+    "completed": "Completed"
+  }
+}

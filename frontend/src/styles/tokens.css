@@ -1,0 +1,73 @@
+:root {
+  /* ============================================================
+     Sang Ehsan — Black & Gold Luxury Design Tokens
+     ============================================================ */
+
+  /* ----- Core Blacks ----- */
+  --color-black-pure: #000000;
+  --color-black-deep: #050505;
+  --color-black-soft: #0D0D0D;
+  --color-black-elevated: #141414;
+  --color-black-surface: #0A0A0A;
+  --color-black-card: #111111;
+  --color-black-overlay: rgba(0, 0, 0, 0.82);
+  --color-black-header: rgba(5, 5, 5, 0.95);
+  --color-black-hero-overlay-top: rgba(0, 0, 0, 0.55);
+  --color-black-hero-overlay-mid: rgba(0, 0, 0, 0.48);
+  --color-black-hero-overlay-bottom: rgba(0, 0, 0, 0.66);
+  --color-bg-card: #1C1810;
+
+  /* ----- Luxury Golds ----- */
+  --color-gold-dark: #AA7C11;
+  --color-gold: #D4AF37;
+  --color-gold-light: #FFD700;
+  --color-gold-pale: #E8D48B;
+  --color-gold-subtle: rgba(212, 175, 55, 0.12);
+  --color-gold-border: rgba(212, 175, 55, 0.30);
+  --color-gold-border-strong: rgba(255, 215, 0, 0.55);
+  --color-gold-champagne: #FFE066;
+  --color-gold-warm: #E0B840;
+  --color-gold-rich: #C5A028;
+  --color-gold-metallic: #D4AF37;
+  --color-gold-pure: #FFD700;
+  --color-gold-medium: #C5A059;
+  --color-gold-bright: #FFD700;
+  --color-gold-gradient: linear-gradient(135deg, #FFD700 0%, #D4AF37 50%, #AA7C11 100%);
+  --color-white-replacement: #D4AF37;
+  --color-bg-white-sections: #F4E3B1;
+  --color-text-on-dark: #FFD700;
+  --color-border-gold: #C5A059;
+
+  /* ----- Typography ----- */
+  --font-main: "Peyda", Tahoma, sans-serif;
+
+  /* ----- Border Radius ----- */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-card: 10px;
+  --radius-btn: 6px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* ----- Shadows ----- */
+  --shadow-gold: 0 0 0 1px rgba(212, 175, 55, 0.25), 0 0 20px rgba(255, 215, 0, 0.15), 0 14px 40px rgba(0, 0, 0, 0.7);
+  --shadow-gold-soft: 0 0 24px rgba(255, 215, 0, 0.12);
+  --shadow-luxury: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --shadow-card: 0 18px 40px rgba(0, 0, 0, 0.6);
+  --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-medium: 0 22px 48px rgba(0, 0, 0, 0.6);
+  --shadow-btn-hover: 0 6px 20px rgba(255, 215, 0, 0.25), 0 2px 6px rgba(0, 0, 0, 0.4);
+
+  /* ----- Transitions ----- */
+  --transition-fast: 180ms ease;
+  --transition-normal: 350ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-luxury: 700ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* ----- Legacy alias compatibility ----- */
+  --ehsan-navy-dark: var(--color-black-deep);
+  --ehsan-navy-light: var(--color-black-soft);
+  --ehsan-gold: var(--color-gold);
+  --ehsan-gold-hover: var(--color-gold-light);
+  --ehsan-white: var(--color-gold-champagne);
+  --ehsan-gray: var(--color-gold-pale);
+}

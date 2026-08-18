@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Pietra Grey marble stone texture">
+  <title>Pietra Grey Marble</title>
+  <defs>
+    <linearGradient id="grey-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a3a42"/>
+      <stop offset=".5" stop-color="#4a4a52"/>
+      <stop offset="1" stop-color="#35353d"/>
+    </linearGradient>
+    <filter id="grey-noise">
+      <feTurbulence baseFrequency=".02 .05" numOctaves="4" seed="20" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 .4 0 0 0 0 .38 0 0 0 0 .35 0 0 0 .3 0"/>
+      <feBlend in="SourceGraphic" mode="overlay"/>
+    </filter>
+    <filter id="grey-vein">
+      <feTurbulence baseFrequency=".0015 .06" numOctaves="4" seed="66" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 .7 0 0 0 0 .68 0 0 0 0 .65 0 0 0 .25 0"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#grey-bg)"/>
+  <rect width="1200" height="900" filter="url(#grey-noise)" opacity=".5"/>
+  <rect width="1200" height="900" filter="url(#grey-vein)" opacity=".4"/>
+  <path d="M0 250c200-60 350-30 500-80s200-50 350-30 200 40 350-20" fill="none" stroke="#e8e0d0" stroke-opacity=".2" stroke-width="18"/>
+  <path d="M0 450c150 20 280-30 420-40s180-80 360-20 200 30 420-40" fill="none" stroke="#f0e8d8" stroke-opacity=".15" stroke-width="12"/>
+  <path d="M0 680c250-40 300-20 550-60s250 30 400-10 150-30 250-20" fill="none" stroke="#e0d8c8" stroke-opacity=".12" stroke-width="10"/>
+  <path d="M-50 350c100-30 200-20 300-50" fill="none" stroke="#f5f0e0" stroke-opacity=".1" stroke-width="25"/>
+  <path d="M600 500c150-40 250-20 400-60" fill="none" stroke="#e8e0d0" stroke-opacity=".08" stroke-width="20"/>
+</svg>

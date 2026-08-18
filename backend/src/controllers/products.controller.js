@@ -1,0 +1,148 @@
+import { listProducts, getProduct, createProduct, updateProduct, deleteProduct } from '../services/products.service.js';
+import { successResponse, errorResponse } from '../utils/apiResponse.js';
+import { logActivity } from '../services/logs.service.js';
+import { randomUUID } from 'crypto';
+
+function slugify(text) {
+  return text
+    .toString()
+    .toLowerCase()
+    .trim()
+    .replace(/\s+/g, '-')
+    .replace(/[^\w\-]+/g, '')
+    .replace(/\-\-+/g, '-')
+    .replace(/^-+/, '')
+    .replace(/-+$/, '');
+}
+
+export function getAllProducts(request, response) {
+  const products = listProducts(request.query);
+  return successResponse(response, products);
+}
+
+export function getProductByIdentifier(request, response) {
+  const product = getProduct(request.params.identifier);
+  if (!product) {
+    return errorResponse(response, 'محصول موردنظر پیدا نشد.', 404);
+  }
+  return successResponse(response, product);
+}
+
+export async function createProductHandler(request, response) {
+  const body = request.body;
+  if (!body.name || !body.category) {
+    return errorResponse(response, 'نام و دسته‌بندی محصول الزامی است.', 400);
+  }
+  const product = {
+    id: `prod_${randomUUID()}`,
+    slug: body.slug || slugify(body.name || body.englishName || 'product'),
+    name: body.name || '',
+    englishName: body.englishName || '',
+    arabicName: body.arabicName || '',
+    category: body.category || '',
+    englishCategory: body.englishCategory || '',
+    arabicCategory: body.arabicCategory || '',
+    stoneType: body.stoneType || '',
+    englishStoneType: body.englishStoneType || '',
+    arabicStoneType: body.arabicStoneType || '',
+    color: body.color || '',
+    englishColor: body.englishColor || '',
+    arabicColor: body.arabicColor || '',
+    origin: body.origin || '',
+    englishOrigin: body.englishOrigin || '',
+    arabicOrigin: body.arabicOrigin || '',
+    dimensions: body.dimensions || '',
+    englishDimensions: body.englishDimensions || '',
+    arabicDimensions: body.arabicDimensions || '',
+    thickness: body.thickness || '',
+    englishThickness: body.englishThickness || '',
+    arabicThickness: body.arabicThickness || '',
+    finishType: Array.isArray(body.finishType) ? body.finishType : [],
+    englishFinishType: Array.isArray(body.englishFinishType) ? body.englishFinishType : [],
+    arabicFinishType: Array.isArray(body.arabicFinishType) ? body.arabicFinishType : [],
+    applications: Array.isArray(body.applications) ? body.applications : [],
+    englishApplications: Array.isArray(body.englishApplications) ? body.englishApplications : [],
+    arabicApplications: Array.isArray(body.arabicApplications) ? body.arabicApplications : [],
+    stockStatus: body.stockStatus || 'in-stock',
+    priceStatus: body.priceStatus || 'contact',
+    price: body.price != null ? Number(body.price) : null,
+    discountPrice: body.discountPrice != null ? Number(body.discountPrice) : null,
+    stockQuantity: body.stockQuantity != null ? Number(body.stockQuantity) : null,
+    lowStockThreshold: body.lowStockThreshold != null ? Number(body.lowStockThreshold) : null,
+    unit: body.unit || 'm2',
+    description: body.description || '',
+    englishDescription: body.englishDescription || '',
+    arabicDescription: body.arabicDescription || '',
+    technicalSpecs: body.technicalSpecs || '',
+    englishTechnicalSpecs: body.englishTechnicalSpecs || '',
+    arabicTechnicalSpecs: body.arabicTechnicalSpecs || '',
+    mainImage: body.mainImage || '',
+    images: Array.isArray(body.images) ? body.images : [],
+    galleryImages: Array.isArray(body.galleryImages) ? body.galleryImages : [],
+    isFeatured: !!body.isFeatured,
+    isActive: body.isActive !== false,
+    createdAt: new Date().toISOString(),
+    updatedAt: new Date().toISOString(),
+  };
+
+  const created = await createProduct(product);
+  await logActivity(request.user, 'create_product', 'product', { productId: created.id, name: created.name });
+  const { price, priceStatus: _ps, unitPrice, ...publicProduct } = created;
+  return successResponse(response, publicProduct, 201);
+}
+
+export async function updateProductHandler(request, response) {
+  const existing = getProduct(request.params.id);
+  if (!existing) {
+    return errorResponse(response, 'محصول موردنظر پیدا نشد.', 404);
+  }
+
+  const body = request.body;
+  const updates = {};
+  const fields = ['name', 'englishName', 'arabicName', 'slug', 'category', 'englishCategory', 'arabicCategory',
+    'stoneType', 'englishStoneType', 'arabicStoneType', 'color', 'englishColor', 'arabicColor',
+    'origin', 'englishOrigin', 'arabicOrigin', 'dimensions', 'englishDimensions', 'arabicDimensions',
+    'thickness', 'englishThickness', 'arabicThickness', 'stockStatus', 'priceStatus',
+    'description', 'englishDescription', 'arabicDescription',
+    'technicalSpecs', 'englishTechnicalSpecs', 'arabicTechnicalSpecs',
+    'mainImage', 'unit'];
+
+  for (const f of fields) {
+    if (body[f] !== undefined) updates[f] = body[f];
+  }
+
+  if (body.price !== undefined) updates.price = body.price != null ? Number(body.price) : null;
+  if (body.discountPrice !== undefined) updates.discountPrice = body.discountPrice != null ? Number(body.discountPrice) : null;
+  if (body.stockQuantity !== undefined) updates.stockQuantity = body.stockQuantity != null ? Number(body.stockQuantity) : null;
+  if (body.lowStockThreshold !== undefined) updates.lowStockThreshold = body.lowStockThreshold != null ? Number(body.lowStockThreshold) : null;
+  if (body.isFeatured !== undefined) updates.isFeatured = !!body.isFeatured;
+  if (body.isActive !== undefined) updates.isActive = !!body.isActive;
+
+  for (const arrField of ['finishType', 'englishFinishType', 'arabicFinishType', 'applications', 'englishApplications', 'arabicApplications', 'images', 'galleryImages']) {
+    if (Array.isArray(body[arrField])) updates[arrField] = body[arrField];
+  }
+
+  if (body.name && !body.slug) {
+    updates.slug = slugify(body.name);
+  }
+
+  updates.updatedAt = new Date().toISOString();
+
+  const updated = await updateProduct(request.params.id, updates);
+  if (!updated) {
+    return errorResponse(response, 'خطا در به‌روزرسانی محصول.', 500);
+  }
+  await logActivity(request.user, 'update_product', 'product', { productId: updated.id, name: updated.name });
+  const { price, priceStatus: _ps, unitPrice, ...publicProduct } = updated;
+  return successResponse(response, publicProduct);
+}
+
+export async function deleteProductHandler(request, response) {
+  const existing = getProduct(request.params.id);
+  if (!existing) {
+    return errorResponse(response, 'محصول موردنظر پیدا نشد.', 404);
+  }
+  await deleteProduct(request.params.id);
+  await logActivity(request.user, 'delete_product', 'product', { productId: existing.id, name: existing.name });
+  return successResponse(response, { message: 'محصول با موفقیت حذف شد.' });
+}

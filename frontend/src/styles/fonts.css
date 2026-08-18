@@ -1,0 +1,65 @@
+/* ===== Peyda Persian Font =====
+   Open-source SIL OFL license
+   https://github.com/font-store/PeydaFont
+
+   Font files must be placed in:
+   frontend/public/fonts/peyda/
+
+   Required files (woff2):
+   - PeydaWeb-Regular.woff2
+   - PeydaWeb-Medium.woff2
+   - PeydaWeb-SemiBold.woff2
+   - PeydaWeb-Bold.woff2
+   - PeydaWeb-ExtraBold.woff2
+   - PeydaWeb-Black.woff2
+
+   Download from: https://github.com/font-store/PeydaFont/releases
+*/
+
+@font-face {
+  font-family: 'Peyda';
+  src: url('/fonts/peyda/PeydaWeb-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Peyda';
+  src: url('/fonts/peyda/PeydaWeb-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Peyda';
+  src: url('/fonts/peyda/PeydaWeb-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Peyda';
+  src: url('/fonts/peyda/PeydaWeb-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Peyda';
+  src: url('/fonts/peyda/PeydaWeb-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Peyda';
+  src: url('/fonts/peyda/PeydaWeb-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

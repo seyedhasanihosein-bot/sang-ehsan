@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Cream marble stone texture">
+  <title>Cream Marble</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5efe6"/>
+      <stop offset=".3" stop-color="#ede4d3"/>
+      <stop offset=".7" stop-color="#f0e8d8"/>
+      <stop offset="1" stop-color="#e8dcc8"/>
+    </linearGradient>
+    <filter id="noise">
+      <feTurbulence baseFrequency=".015 .04" numOctaves="5" seed="8" type="fractalNoise"/>
+      <feColorMatrix values=".7 0 0 0 .1 .65 0 0 0 .08 .6 0 0 0 .05 0 0 0 .2 0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <filter id="vein">
+      <feTurbulence baseFrequency=".002 .05" numOctaves="3" seed="42" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 .45 0 0 0 0 .35 0 0 0 0 .25 0 0 0 .15 0"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" filter="url(#noise)" opacity=".6"/>
+  <rect width="1200" height="900" filter="url(#vein)" opacity=".5"/>
+  <path d="M0 300c200-50 350-80 500-30s200 100 350 80 200-60 350-20" fill="none" stroke="#d4c5a0" stroke-opacity=".3" stroke-width="15"/>
+  <path d="M0 500c150 30 280 80 420 20s180-120 360-60 200 80 420-10" fill="none" stroke="#c8b892" stroke-opacity=".25" stroke-width="12"/>
+  <path d="M0 700c250-60 300-20 550-70s250 60 400 10 150-50 250-30" fill="none" stroke="#dccba8" stroke-opacity=".2" stroke-width="8"/>
+</svg>

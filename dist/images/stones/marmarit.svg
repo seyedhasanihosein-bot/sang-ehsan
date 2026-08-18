@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Marmarit natural stone">
+  <defs><linearGradient id="marmarit" x1="0" x2="1"><stop stop-color="#574a40"/><stop offset=".5" stop-color="#8a715a"/><stop offset="1" stop-color="#3e3936"/></linearGradient></defs><rect width="1200" height="900" fill="url(#marmarit)"/><g fill="none" stroke="#e2c798" opacity=".46"><path d="M-80 293c254-164 413 140 616-42 164-147 323-23 742-175" stroke-width="10"/><path d="M-20 808c173-182 315-42 465-168 201-169 378 24 802-185" stroke-width="6"/></g>
+</svg>
