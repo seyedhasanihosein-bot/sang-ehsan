@@ -1,9 +1,8 @@
-import { Menu, Phone, ShoppingCart, X } from 'lucide-react';
+import { Menu, ShoppingCart, X } from 'lucide-react';
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useLanguage } from '../../app/providers/I18nProvider';
 import { useCart } from '../../app/providers/CartProvider';
-import { CONTACT_INFO } from '../../lib/constants';
 import LanguageSelector from './LanguageSelector';
 import ThemeToggle from './ThemeToggle';
 
@@ -56,14 +55,6 @@ function SiteHeader() {
           >
             {t('navigation.quoteList')}
           </Link>
-          <a
-            aria-label={`${t('contact.callNow')}: ${CONTACT_INFO.phone}`}
-            className="header-phone"
-            href={CONTACT_INFO.phoneHref}
-          >
-            <Phone aria-hidden="true" size={17} />
-            <span>{CONTACT_INFO.phone}</span>
-          </a>
           <Link aria-label={t('cart.title')} className="cart-link" to="/cart" onClick={() => setIsMenuOpen(false)}>
             <ShoppingCart aria-hidden="true" size={19} />
             <span className="cart-link__label">{t('cart.title')}</span>
