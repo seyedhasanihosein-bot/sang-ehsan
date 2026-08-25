@@ -1,67 +1,166 @@
+/* ============================================================
+   Sang Ehsan — Dark & Light Theme System
+   ============================================================ */
+
+/* ---- Dark Theme (default) ---- */
 :root {
-  /* ============================================================
-     Sang Ehsan — Black & Gold Luxury Theme
-     ============================================================ */
   color-scheme: dark;
 
-  /* ----- Backgrounds ----- */
-  --color-bg: var(--color-black-pure);
-  --color-surface: var(--color-black-deep);
-  --color-surface-2: var(--color-black-soft);
-  --color-surface-3: var(--color-black-elevated);
-  --color-surface-elevated: var(--color-black-card);
-  --color-surface-strong: var(--color-black-deep);
+  /* Backgrounds */
+  --color-bg: #080B12;
+  --color-surface: #111318;
+  --color-surface-2: #181B22;
+  --color-surface-3: #1F2330;
+  --color-surface-elevated: #181B22;
+  --color-surface-strong: #06080D;
 
-  /* ----- Text ----- */
-  --color-text: var(--color-gold-champagne);
-  --color-text-soft: var(--color-gold-pale);
-  --color-text-muted: var(--color-gold-dark);
-  --color-muted: var(--color-text-muted);
+  /* Text */
+  --color-text: #FFFFFF;
+  --color-text-soft: #D0D3DA;
+  --color-text-muted: #B8BCC7;
+  --color-muted: #B8BCC7;
 
-  /* ----- Borders ----- */
-  --color-border: rgba(212, 175, 55, 0.15);
-  --color-border-strong: var(--color-gold-border);
+  /* Borders */
+  --color-border: rgba(201, 162, 39, 0.25);
+  --color-border-strong: rgba(201, 162, 39, 0.45);
 
-  /* ----- Accent / Primary ----- */
-  --color-primary: var(--color-gold);
-  --color-primary-strong: var(--color-gold-light);
-  --color-accent: var(--color-gold);
-  --color-accent-hover: var(--color-gold-light);
-  --color-accent-soft: var(--color-gold-dark);
-  --color-accent-contrast: var(--color-black-pure);
+  /* Accent / Brand Gold */
+  --color-primary: var(--text-gold);
+  --color-primary-strong: var(--text-gold-bright);
+  --color-accent: var(--text-gold);
+  --color-accent-hover: #E2C45A;
+  --color-accent-soft: #A07E18;
+  --color-accent-contrast: #080B12;
 
-  /* ----- Headings ----- */
-  --color-heading: #C9A227;
+  /* Headings */
+  --color-heading: var(--text-gold-bright);
 
-  /* ----- Links ----- */
-  --color-link: var(--color-gold);
-  --color-link-hover: var(--color-gold-light);
+  /* Text */
+  --text-heading: var(--text-gold-bright);
+  --color-text: var(--text-primary);
 
-  /* ----- Status (monochrome-gold) ----- */
-  --color-success: #A09040;
-  --color-warning: var(--color-gold);
-  --color-danger: #A06050;
+  /* Links */
+  --color-link: var(--text-gold);
+  --color-link-hover: var(--text-gold-bright);
 
-  /* ----- Overlays ----- */
-  --color-overlay: var(--color-black-overlay);
-  --header-bg: var(--color-black-header);
-  --hero-overlay: rgba(0, 0, 0, 0.72);
-  --hero-text: var(--color-gold-champagne);
-  --hero-muted: var(--color-gold-pale);
-  --hero-text-shadow: 0 2px 16px rgba(0, 0, 0, 0.8), 0 0 60px rgba(255, 215, 0, 0.10);
+  /* Status */
+  --color-success: #4CAF50;
+  --color-warning: #E2C45A;
+  --color-danger: #E57373;
 
-  /* ----- Legacy gold aliases ----- */
-  --color-gold: var(--color-gold);
-  --color-gold-light: var(--color-gold-light);
-  --color-gold-dark: var(--color-gold-dark);
-  --color-navy: var(--color-black-soft);
-  --color-navy-dark: var(--color-black-deep);
-  --color-navy-light: var(--color-black-elevated);
+  /* Overlays & Header */
+  --color-overlay: rgba(8, 11, 18, 0.88);
+  --header-bg: rgba(8, 11, 18, 0.94);
+  --hero-overlay: rgba(8, 11, 18, 0.75);
+  --hero-text: #FFFFFF;
+  --hero-muted: #D0D3DA;
+  --hero-text-shadow: 0 2px 16px rgba(0, 0, 0, 0.7);
 
-  /* ----- Theme-independent ----- */
-  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
-  --duration-fast: 180ms;
-  --duration-normal: 350ms;
-  --duration-slow: 600ms;
+  /* Shadows */
+  --shadow-soft: 0 2px 12px rgba(0, 0, 0, 0.35);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.45);
+  --shadow-medium: 0 8px 30px rgba(0, 0, 0, 0.55);
+  --shadow-luxury: 0 4px 24px rgba(0, 0, 0, 0.5);
+  --shadow-btn-hover: 0 4px 16px rgba(201, 162, 39, 0.25);
+  --shadow-gold-soft: 0 8px 24px rgba(201, 162, 39, 0.12);
+
+  /* Legacy compatibility */
+  --ehsan-navy-dark: #06080D;
+  --ehsan-navy-light: #181B22;
+  --ehsan-gold: #C9A227;
+  --ehsan-gold-hover: #E2C45A;
+  --ehsan-white: #FFFFFF;
+  --ehsan-gray: #B8BCC7;
+  --color-gold: #C9A227;
+  --color-gold-light: #E2C45A;
+  --color-gold-dark: #A07E18;
+  --color-gold-pale: #D0D3DA;
+  --color-gold-subtle: rgba(201, 162, 39, 0.12);
+  --color-gold-border: rgba(201, 162, 39, 0.30);
+  --color-gold-border-strong: rgba(201, 162, 39, 0.55);
+  --color-navy: #111318;
+  --color-navy-dark: #080B12;
+  --color-navy-light: #181B22;
+  --color-heading-gold: #C9A227;
+  --color-gold-gradient: linear-gradient(135deg, #E2C45A 0%, #C9A227 50%, #A07E18 100%);
+}
+
+/* ---- Light Theme ---- */
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Backgrounds */
+  --color-bg: #F7F7F5;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F0F1F3;
+  --color-surface-3: #E6E7EA;
+  --color-surface-elevated: #FFFFFF;
+  --color-surface-strong: #EBECEE;
+
+  /* Text */
+  --color-text: #171717;
+  --color-text-soft: #3D4045;
+  --color-text-muted: #5F6368;
+  --color-muted: #5F6368;
+
+  /* Borders */
+  --color-border: #E2E2E2;
+  --color-border-strong: #C5C5C5;
+
+  /* Accent / Brand Gold */
+  --color-primary: #A98212;
+  --color-primary-strong: #8B6914;
+  --color-accent: #A98212;
+  --color-accent-hover: #C9A227;
+  --color-accent-soft: #C9A227;
+  --color-accent-contrast: #FFFFFF;
+
+  /* Headings */
+  --color-heading: #A98212;
+  --text-heading: #171717;
+
+  /* Links */
+  --color-link: #A98212;
+  --color-link-hover: #8B6914;
+
+  /* Status */
+  --color-success: #388E3C;
+  --color-warning: #A98212;
+  --color-danger: #D32F2F;
+
+  /* Overlays & Header */
+  --color-overlay: rgba(0, 0, 0, 0.35);
+  --header-bg: rgba(255, 255, 255, 0.94);
+  --hero-overlay: rgba(0, 0, 0, 0.40);
+  --hero-text: #171717;
+  --hero-muted: #5F6368;
+  --hero-text-shadow: none;
+
+  /* Shadows */
+  --shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.08);
+  --shadow-medium: 0 4px 20px rgba(0, 0, 0, 0.10);
+  --shadow-luxury: 0 4px 16px rgba(0, 0, 0, 0.10);
+  --shadow-btn-hover: 0 4px 14px rgba(169, 130, 18, 0.25);
+  --shadow-gold-soft: 0 8px 24px rgba(169, 130, 18, 0.08);
+
+  /* Legacy compatibility */
+  --ehsan-navy-dark: #1A1A1A;
+  --ehsan-navy-light: #FFFFFF;
+  --ehsan-gold: #A98212;
+  --ehsan-gold-hover: #C9A227;
+  --ehsan-white: #171717;
+  --ehsan-gray: #5F6368;
+  --color-gold: #A98212;
+  --color-gold-light: #D4A535;
+  --color-gold-dark: #9A710E;
+  --color-gold-pale: #5F6368;
+  --color-gold-subtle: rgba(184, 138, 20, 0.10);
+  --color-gold-border: rgba(184, 138, 20, 0.30);
+  --color-gold-border-strong: rgba(184, 138, 20, 0.50);
+  --color-navy: #FFFFFF;
+  --color-navy-dark: #F0F1F3;
+  --color-navy-light: #FFFFFF;
+  --color-heading-gold: #A98212;
+  --color-gold-gradient: linear-gradient(135deg, #C9A227 0%, #A98212 50%, #8B6914 100%);
 }

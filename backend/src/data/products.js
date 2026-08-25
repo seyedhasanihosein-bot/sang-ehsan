@@ -68,13 +68,24 @@ const products = [
     "description": "مرمریت لاشتر با زمینه خاکستری عمیق و رگه‌های سفید طبیعی؛ انتخابی شاخص برای فضاهای معماری مدرن و لوکس.",
     "englishDescription": "Pietra Grey marble with a deep charcoal ground and natural white veining, selected for refined modern interiors.",
     "arabicDescription": "رخام لاشتر بخلفية رمادية فحمية عميقة وعروق بيضاء طبيعية، خيار مميز للمساحات المعمارية الحديثة والفاخرة.",
-    "mainImage": "/images/stones/lashtar.svg",
+    "mainImage": "/uploads/1787673825992-573820909.jpg",
     "galleryImages": [
-      "/images/stones/lashtar.svg"
+      "/uploads/1787673825992-573820909.jpg"
     ],
     "isFeatured": true,
     "createdAt": "2026-07-31T00:00:00.000Z",
-    "updatedAt": "2026-07-31T00:00:00.000Z"
+    "updatedAt": "2026-08-25T16:03:50.118Z",
+    "technicalSpecs": "",
+    "englishTechnicalSpecs": "",
+    "arabicTechnicalSpecs": "",
+    "unit": "m2",
+    "discountPrice": null,
+    "stockQuantity": null,
+    "lowStockThreshold": 5,
+    "isActive": true,
+    "images": [
+      "/uploads/1787673825992-573820909.jpg"
+    ]
   },
   {
     "id": "azna-white-stone",
@@ -224,13 +235,24 @@ const products = [
     "description": "مرمریت دهبید با رنگ کرم روشن و استخوانی، انتخابی ماندگار برای هتل‌ها، ویلاها و فضاهای کلاسیک.",
     "englishDescription": "A light cream and ivory marble that brings enduring elegance to hotels, villas, and classic interiors.",
     "arabicDescription": "رخام دهبيد بدرجات كريمية وعاجية فاتحة، يضفي أناقة دائمة على الفنادق والفلل والتصاميم الكلاسيكية.",
-    "mainImage": "/images/stones/dehbid.svg",
+    "mainImage": "/uploads/1787676988372-514521648.jpg",
     "galleryImages": [
-      "/images/stones/dehbid.svg"
+      "/uploads/1787676988372-514521648.jpg"
     ],
     "isFeatured": true,
     "createdAt": "2026-07-31T00:00:00.000Z",
-    "updatedAt": "2026-07-31T00:00:00.000Z"
+    "updatedAt": "2026-08-25T16:56:34.274Z",
+    "technicalSpecs": "",
+    "englishTechnicalSpecs": "",
+    "arabicTechnicalSpecs": "",
+    "unit": "m2",
+    "discountPrice": null,
+    "stockQuantity": null,
+    "lowStockThreshold": 5,
+    "isActive": true,
+    "images": [
+      "/uploads/1787676988372-514521648.jpg"
+    ]
   },
   {
     "id": "onyx-marble-stone",

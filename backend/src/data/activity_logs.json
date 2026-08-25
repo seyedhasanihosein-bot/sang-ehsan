@@ -1,5 +1,31 @@
 [
   {
+    "id": "log_27bb18a4-2263-4df0-aa3e-03e48be5bca3",
+    "adminId": "usr_super_admin",
+    "adminName": "مدیر ارشد",
+    "adminEmail": "admin@sangehsan.ir",
+    "action": "update_product",
+    "entity": "product",
+    "details": {
+      "productId": "dehbid-marble",
+      "name": "سنگ دهبید"
+    },
+    "timestamp": "2026-08-25T16:56:34.278Z"
+  },
+  {
+    "id": "log_5cc4d0e9-441e-430a-9be1-37f18ae9b95a",
+    "adminId": "usr_super_admin",
+    "adminName": "مدیر ارشد",
+    "adminEmail": "admin@sangehsan.ir",
+    "action": "update_product",
+    "entity": "product",
+    "details": {
+      "productId": "laashtar-stone",
+      "name": "سنگ لاشتر"
+    },
+    "timestamp": "2026-08-25T16:03:50.121Z"
+  },
+  {
     "id": "log_82547a64-dd96-4def-a991-5228bd243bd6",
     "adminId": "usr_super_admin",
     "adminName": "مدیر ارشد",

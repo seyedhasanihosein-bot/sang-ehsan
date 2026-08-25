@@ -3,9 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#111111" />
+    <meta name="theme-color" content="#F7F7F5" />
     <meta name="description" content="فروشگاه سنگ طبیعی احسان" />
     <title>سنگ احسان</title>
+    <script>
+      (function(){try{var t=localStorage.getItem('sang-ehsan-theme');if(!t){t=window.matchMedia('(prefers-color-scheme:light)').matches?'light':'dark'}document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
+      (function(){try{var t=document.documentElement.getAttribute('data-theme');var c=t==='light'?'#F7F7F5':'#080B12';var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',c)}catch(e){}})();
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -20,7 +20,7 @@ function ThemeToggle() {
       onClick={toggleTheme}
     >
       <span className="theme-toggle__icon" aria-hidden="true">
-        {isDarkTheme ? <Sun size={18} /> : <Moon size={18} />}
+        {isDarkTheme ? <Moon size={18} /> : <Sun size={18} />}
       </span>
       <span className="sr-only">{label}</span>
     </button>

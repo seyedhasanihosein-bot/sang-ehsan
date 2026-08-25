@@ -700,7 +700,7 @@
   justify-content: center;
   gap: 8px;
   padding: 11px 20px;
-  background: linear-gradient(135deg, #FFD700, #D4AF37);
+  background: var(--color-accent);
   color: var(--color-accent-contrast);
   border: none;
   border-radius: 8px;
