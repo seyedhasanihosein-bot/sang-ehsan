@@ -34,7 +34,8 @@ function getInitialLanguage() {
     return 'fa';
   }
 
-  const savedLanguage = window.localStorage.getItem(LANGUAGE_STORAGE_KEY);
+  let savedLanguage;
+  try { savedLanguage = window.localStorage.getItem(LANGUAGE_STORAGE_KEY); } catch { savedLanguage = null; }
   return languages[savedLanguage] ? savedLanguage : 'fa';
 }
 
@@ -53,7 +54,7 @@ export function LanguageProvider({ children }) {
     document.documentElement.lang = languageConfig.code;
     document.documentElement.dir = languageConfig.direction;
     document.body.dir = languageConfig.direction;
-    window.localStorage.setItem(LANGUAGE_STORAGE_KEY, language);
+    try { window.localStorage.setItem(LANGUAGE_STORAGE_KEY, language); } catch {}
   }, [language]);
 
   const setLanguage = useCallback((nextLanguage) => {

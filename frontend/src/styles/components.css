@@ -12,7 +12,7 @@
   border: 1px solid transparent;
   border-radius: var(--radius-btn);
   cursor: pointer;
-  transition: background var(--duration-fast) var(--ease-smooth), color var(--duration-fast) var(--ease-smooth), border-color var(--duration-fast) var(--ease-smooth), box-shadow var(--duration-fast) var(--ease-smooth);
+  transition: background var(--duration-normal) var(--ease-smooth), color var(--duration-fast) var(--ease-smooth), border-color var(--duration-normal) var(--ease-smooth), box-shadow var(--duration-normal) var(--ease-smooth), transform var(--duration-fast) var(--ease-smooth);
   white-space: nowrap;
   position: relative;
   overflow: hidden;
@@ -31,6 +31,7 @@
   background: var(--color-accent);
   border-color: var(--color-accent);
   box-shadow: var(--shadow-btn-hover);
+  background-image: var(--color-accent-gradient);
 }
 
 .button--primary:hover {
@@ -1227,3 +1228,128 @@
 .site-shell > main {
   flex: 1;
 }
+
+/* Refined black and gold presentation layer */
+:root:not([data-theme='light']) .site-header {
+  background: color-mix(in srgb, var(--header-bg) 88%, transparent);
+  backdrop-filter: blur(18px) saturate(125%);
+}
+:root:not([data-theme='light']) .hero {
+  background:
+    radial-gradient(ellipse at 82% 42%, rgba(212,175,55,.10), transparent 42%),
+    linear-gradient(115deg, #080808 0%, #111 54%, #0A0A0A 100%);
+}
+:root:not([data-theme='light']) .hero::after {
+  position:absolute; inset:0; content:''; pointer-events:none;
+  background:linear-gradient(90deg, rgba(10,10,10,.12), rgba(10,10,10,.28) 48%, rgba(10,10,10,.82));
+}
+:root:not([data-theme='light']) .hero__content { z-index:2; }
+:root:not([data-theme='light']) .hero__cnc { z-index:1; opacity:.72; filter:drop-shadow(0 16px 38px rgba(212,175,55,.10)); }
+:root:not([data-theme='light']) .hero h1 {
+  background:linear-gradient(115deg,#FCF6BA 0%,#D4AF37 38%,#F8F9FA 78%);
+  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
+  text-shadow:none;
+}
+:root:not([data-theme='light']) .hero h1::after {
+  width:112px; height:2px; background:var(--gold-gradient); box-shadow:0 0 18px rgba(212,175,55,.32);
+}
+:root:not([data-theme='light']) .product-card,
+:root:not([data-theme='light']) .showroom-card,
+:root:not([data-theme='light']) .project-card,
+:root:not([data-theme='light']) .estimator-card,
+:root:not([data-theme='light']) .consultation-panel,
+:root:not([data-theme='light']) .reason-card {
+  border-color:rgba(212,175,55,.20);
+  background:linear-gradient(145deg,rgba(29,29,29,.94),rgba(17,17,17,.98));
+  box-shadow:0 12px 34px rgba(0,0,0,.26), inset 0 1px rgba(255,255,255,.025);
+  backdrop-filter:blur(10px);
+}
+:root:not([data-theme='light']) .product-card:hover,
+:root:not([data-theme='light']) .showroom-card:hover,
+:root:not([data-theme='light']) .project-card:hover {
+  border-color:rgba(212,175,55,.54);
+  box-shadow:0 18px 44px rgba(0,0,0,.42),0 0 28px rgba(212,175,55,.09);
+}
+:root:not([data-theme='light']) .product-card__badge {
+  background:var(--gold-gradient);
+  box-shadow:0 4px 16px rgba(212,175,55,.18);
+}
+:root:not([data-theme='light']) .button--outline:hover,
+:root:not([data-theme='light']) .button--secondary:hover {
+  box-shadow:0 0 22px rgba(212,175,55,.10);
+}
+:root:not([data-theme='light']) .form-field input,
+:root:not([data-theme='light']) .form-field textarea,
+:root:not([data-theme='light']) .form-field select,
+:root:not([data-theme='light']) .stone-filters select,
+:root:not([data-theme='light']) .estimator-card input,
+:root:not([data-theme='light']) .estimator-card select {
+  background:rgba(22,22,22,.92);
+  border-color:rgba(212,175,55,.22);
+}
+:root:not([data-theme='light']) .section--charcoal {
+  background:linear-gradient(180deg,#101010,#0B0B0B);
+}
+:root:not([data-theme='light']) .site-footer {
+  background:linear-gradient(180deg,#111,#090909);
+}
+@media(max-width:760px) {
+  :root:not([data-theme='light']) .hero::after { background:linear-gradient(90deg,rgba(10,10,10,.48),rgba(10,10,10,.72)); }
+  :root:not([data-theme='light']) .hero__cnc { opacity:.34; }
+}
+
+/* Stone showroom, measurement estimator, and project portfolio */
+.stone-filters { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-block-end:24px; }
+.hero__cnc { position:absolute; inset-block:50%; inset-inline-start:2%; width:min(48%,720px); opacity:.64; transform:translateY(-50%); }
+.hero__content { z-index:1; }
+@media(max-width:760px) { .hero__cnc { inset-inline-start:-12%; width:78%; opacity:.22; } }
+.stone-filters label,.estimator-card label { display:grid; gap:6px; color:var(--color-text-muted); font-size:.84rem; font-weight:600; }
+.stone-filters select,.estimator-card select,.estimator-card input { width:100%; min-height:46px; padding:8px 12px; color:var(--color-text); border:1px solid var(--color-border); border-radius:5px; background:var(--color-surface); }
+.showroom-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+.showroom-card,.project-card { overflow:hidden; border:1px solid var(--color-border); border-radius:8px; background:var(--color-surface); }
+.showroom-card__image { position:relative; display:block; width:100%; aspect-ratio:4/3; padding:0; border:0; background:var(--color-surface-elevated); cursor:zoom-in; }
+.showroom-card__image img { width:100%; height:100%; object-fit:cover; }
+.showroom-card__image span { position:absolute; inset-inline-start:12px; inset-block-end:12px; padding:5px 9px; color:white; border-radius:4px; background:#111b; font-size:.78rem; }
+.showroom-card__body { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:16px; }
+.showroom-card__body small,.project-card small { color:var(--color-accent); }
+.showroom-card__body h3,.project-card h3 { margin:4px 0 0; font-size:1.1rem; }
+.showroom-card__body .button { min-height:38px; padding:7px 10px; white-space:nowrap; }
+.stone-lightbox { position:fixed; z-index:100; inset:0; display:grid; align-content:center; justify-items:center; gap:18px; padding:24px; background:#080b12f2; }
+.stone-lightbox__close { position:absolute; inset-block-start:20px; inset-inline-end:24px; color:white; border:0; background:none; font-size:2.5rem; cursor:pointer; }
+.stone-lightbox__preview { display:grid; width:min(90vw,900px); max-height:75vh; aspect-ratio:4/3; overflow:auto; grid-template-columns:1fr; }
+.stone-lightbox__preview.is-bookmatch { grid-template-columns:1fr 1fr; }
+.stone-lightbox__preview img { width:100%; height:100%; min-height:0; object-fit:cover; }
+.stone-lightbox__actions { display:flex; align-items:center; flex-wrap:wrap; justify-content:center; gap:18px; color:white; }
+.estimator-layout { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:clamp(28px,6vw,80px); }
+.estimator-card { display:grid; gap:16px; padding:26px; border:1px solid var(--color-border); border-radius:8px; background:var(--color-surface); box-shadow:var(--shadow-soft); }
+.estimator-dimensions { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.estimator-result { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px; border-radius:5px; background:var(--color-surface-elevated); }
+.estimator-result strong { color:var(--color-accent); }
+.estimator-card>small { color:var(--color-text-muted); }
+.project-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+.project-card img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; }
+.project-card>div { padding:18px; }
+.project-card p { margin:8px 0; color:var(--color-text-soft); }
+.project-card span { color:var(--color-text-muted); font-size:.84rem; }
+@media(max-width:800px) { .showroom-grid,.project-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .estimator-layout { grid-template-columns:1fr; } }
+@media(max-width:560px) { .stone-filters { grid-template-columns:1fr 1fr; } .showroom-grid,.project-grid { grid-template-columns:1fr; } .showroom-card__body { align-items:flex-start; flex-direction:column; } .estimator-card { padding:18px; } }
+
+/* Keep the full-screen hero rules after legacy theme and responsive overrides. */
+.hero { min-height: 100svh; min-height: max(620px, 100svh); isolation:isolate; background:#090909; }
+.hero::before { position:absolute; z-index:1; inset:0; content:''; pointer-events:none; background:linear-gradient(90deg,rgba(5,5,5,.48),rgba(5,5,5,.54)),linear-gradient(0deg,rgba(5,5,5,.56),rgba(5,5,5,.22)); }
+.hero__cnc { position:absolute; z-index:0; inset:0; width:100%; max-width:none; margin:0; overflow:hidden; opacity:.78; transform:none; animation:hero-art-drift 24s ease-in-out infinite alternate; }
+.hero__cnc .cnc-scene { display:grid; width:min(100%,1450px); max-width:none; height:100%; margin:0 auto; place-items:center; }
+.hero__cnc .cnc-scene__svg { width:min(100%,1120px); max-height:100%; }
+.hero__cnc .cnc-head,.hero__cnc .cnc-wheel-group,.hero__cnc .cnc-cut-line,.hero__cnc .cnc-cut-highlight,.hero__cnc .cnc-contact-shadow,.hero__cnc .cnc-water { animation:none!important; }
+.hero__cnc .cnc-head { transform:translate(148px,-21px); }
+.hero__cnc .cnc-cut-line { stroke-dashoffset:0; opacity:.82; }
+.hero__cnc .cnc-cut-highlight { stroke-dashoffset:0; opacity:.46; }
+.hero__cnc .cnc-contact-shadow { opacity:.4; }
+.hero__cnc .cnc-water { opacity:.75; }
+.hero__content { z-index:2; min-height:inherit; align-items:center; text-align:center; }
+.hero h1 { margin:0; font-size:clamp(2.6rem,7vw,6.4rem); line-height:1.35; text-shadow:0 3px 28px rgba(0,0,0,.75); }
+.hero h1::after { display:none; }
+.hero__reveal--title { animation-delay:180ms; }
+@keyframes hero-art-drift { from { transform:scale(1.015) translate3d(-.35%,0,0); } to { transform:scale(1.055) translate3d(.35%,-.25%,0); } }
+@media(max-width:760px) { .hero__cnc { inset:0; width:100%; opacity:.44; } .hero__cnc .cnc-scene__svg { width:145%; max-width:none; } .hero::before { background:rgba(5,5,5,.58); } }
+@media(prefers-reduced-motion:reduce) { .hero__cnc,.hero__reveal--title { animation:none!important; } .hero__cnc { transform:none; } }

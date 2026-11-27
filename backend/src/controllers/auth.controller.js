@@ -6,10 +6,10 @@ import { randomUUID } from 'crypto';
 
 export async function login(request, response) {
   const { email, password } = request.body;
-  if (!email || !password) {
+  if (typeof email !== 'string' || typeof password !== 'string' || email.length > 254 || password.length > 200 || !email.trim() || !password) {
     return errorResponse(response, 'ایمیل و رمز عبور الزامی است.', 400);
   }
-  const result = await loginUser(email, password);
+  const result = await loginUser(email.trim().toLowerCase(), password);
   if (result.error) {
     return errorResponse(response, result.error, 401);
   }
@@ -33,17 +33,17 @@ export async function getUser(request, response) {
 
 export async function createUserHandler(request, response) {
   const { email, password, fullName, role } = request.body;
-  if (!email || !password || !fullName) {
+  if (typeof email !== 'string' || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 || typeof password !== 'string' || password.length < 12 || password.length > 200 || typeof fullName !== 'string' || !fullName.trim() || fullName.length > 120 || (role !== undefined && !['admin', 'inventory_manager', 'sales_manager'].includes(role))) {
     return errorResponse(response, 'ایمیل، رمز عبور و نام الزامی است.', 400);
   }
-  const existing = await getUserByEmail(email);
+  const existing = await getUserByEmail(email.trim().toLowerCase());
   if (existing) {
     return errorResponse(response, 'این ایمیل قبلاً ثبت شده است.', 409);
   }
   const passwordHash = await hashPassword(password);
   const user = {
     id: `usr_${randomUUID()}`,
-    email: email.toLowerCase().trim(),
+    email: email.trim().toLowerCase(),
     passwordHash,
     fullName: fullName.trim(),
     role: role || 'admin',
@@ -58,6 +58,12 @@ export async function createUserHandler(request, response) {
 
 export async function updateUserHandler(request, response) {
   const { fullName, role, isActive, password } = request.body;
+  if ((fullName !== undefined && (typeof fullName !== 'string' || !fullName.trim() || fullName.length > 120)) ||
+      (role !== undefined && !['super_admin', 'admin', 'inventory_manager', 'sales_manager'].includes(role)) ||
+      (isActive !== undefined && typeof isActive !== 'boolean') ||
+      (password !== undefined && (typeof password !== 'string' || password.length < 12 || password.length > 200))) {
+    return errorResponse(response, 'مقادیر واردشده معتبر نیستند.', 400);
+  }
   const updates = {};
   if (fullName !== undefined) updates.fullName = fullName.trim();
   if (role !== undefined) updates.role = role;

@@ -42,20 +42,28 @@ export async function loginUser(email, password) {
 }
 
 export async function seedAdminUser() {
-  const existing = await getUserByEmail('admin@sangehsan.ir');
+  const adminEmail = (process.env.ADMIN_EMAIL || 'admin@sangehsan.ir').trim().toLowerCase();
+  const initialPassword = process.env.ADMIN_PASSWORD;
+  const existing = await getUserByEmail(adminEmail);
   if (existing) {
-    const hashed = await hashPassword('Admin12345!');
     if (existing.passwordHash === 'PLACEHOLDER') {
+      if (process.env.NODE_ENV === 'production' && (!initialPassword || initialPassword.length < 12)) {
+        throw new Error('Set ADMIN_PASSWORD to securely initialize the administrator account.');
+      }
+      const hashed = await hashPassword(initialPassword || 'Admin12345!');
       const { updateUser } = await import('../repositories/users.repository.js');
       await updateUser(existing.id, { passwordHash: hashed });
       console.log('Admin password seeded.');
     }
     return existing;
   }
-  const hashed = await hashPassword('Admin12345!');
+  if (process.env.NODE_ENV === 'production' && (!initialPassword || initialPassword.length < 12)) {
+    throw new Error('Production requires ADMIN_PASSWORD with at least 12 characters to seed the first administrator.');
+  }
+  const hashed = await hashPassword(initialPassword || 'Admin12345!');
   const user = {
     id: 'usr_super_admin',
-    email: 'admin@sangehsan.ir',
+    email: adminEmail,
     passwordHash: hashed,
     fullName: 'مدیر ارشد',
     role: 'super_admin',
@@ -64,6 +72,6 @@ export async function seedAdminUser() {
     updatedAt: new Date().toISOString(),
   };
   await createUser(user);
-  console.log('Default admin user created: admin@sangehsan.ir / Admin12345!');
+  console.log('Initial administrator account created.');
   return user;
 }

@@ -8,6 +8,8 @@ function AdminProductsPage() {
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState('');
   const [deleteId, setDeleteId] = useState(null);
+  const [statusFilter, setStatusFilter] = useState('all');
+  const [loadError, setLoadError] = useState(false);
 
   useEffect(() => {
     loadProducts();
@@ -15,8 +17,12 @@ function AdminProductsPage() {
 
   async function loadProducts() {
     try {
+      setLoading(true);
       const data = await getProducts();
       setProducts(Array.isArray(data) ? data : []);
+      setLoadError(false);
+    } catch {
+      setLoadError(true);
     } finally {
       setLoading(false);
     }
@@ -31,9 +37,14 @@ function AdminProductsPage() {
     } catch {}
   }
 
-  const filtered = products.filter((p) =>
-    !search || p.name?.includes(search) || p.englishName?.toLowerCase().includes(search.toLowerCase())
-  );
+  const filtered = products.filter((p) => {
+    const matchesSearch = !search || [p.name, p.englishName, p.arabicName, p.category, p.englishCategory]
+      .some((value) => value?.toLowerCase().includes(search.toLowerCase()));
+    const matchesStatus = statusFilter === 'all' ||
+      (statusFilter === 'active' ? p.isActive !== false :
+        statusFilter === 'inactive' ? p.isActive === false : p.stockStatus === statusFilter);
+    return matchesSearch && matchesStatus;
+  });
 
   return (
     <div>
@@ -54,6 +65,13 @@ function AdminProductsPage() {
               onChange={(e) => setSearch(e.target.value)}
             />
           </div>
+          <select aria-label="فیلتر وضعیت محصولات" value={statusFilter} onChange={(event) => setStatusFilter(event.target.value)}>
+            <option value="all">همه وضعیت‌ها</option>
+            <option value="active">فعال</option>
+            <option value="inactive">غیرفعال</option>
+            <option value="in-stock">موجود</option>
+            <option value="out-of-stock">ناموجود</option>
+          </select>
           <span style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
             {filtered.length} محصول
           </span>
@@ -61,6 +79,11 @@ function AdminProductsPage() {
 
         {loading ? (
           <div className="admin-loading">در حال بارگذاری...</div>
+        ) : loadError ? (
+          <div className="admin-empty-state">
+            <p>دریافت محصولات ناموفق بود.</p>
+            <button className="button button--secondary" onClick={loadProducts}>تلاش دوباره</button>
+          </div>
         ) : filtered.length === 0 ? (
           <div className="admin-empty-state">
             <Package size={40} className="admin-empty-state__icon" />
@@ -76,6 +99,8 @@ function AdminProductsPage() {
                 <th>نوع سنگ</th>
                 <th>وضعیت</th>
                 <th>ویژه</th>
+                <th>قیمت</th>
+                <th>موجودی</th>
                 <th>عملیات</th>
               </tr>
             </thead>
@@ -103,6 +128,10 @@ function AdminProductsPage() {
                   <td>
                     {product.isFeatured ? <span className="admin-badge admin-badge--active">ویژه</span> : '—'}
                   </td>
+                  <td>{product.priceStatus === 'fixed' && Number.isFinite(Number(product.price))
+                    ? `${new Intl.NumberFormat('fa-IR').format(Number(product.discountPrice || product.price))} تومان`
+                    : 'استعلامی'}</td>
+                  <td>{product.stockQuantity == null ? '—' : new Intl.NumberFormat('fa-IR').format(Number(product.stockQuantity))}</td>
                   <td>
                     <div className="admin-table__actions">
                       <Link to={`/products/${product.slug}`} className="icon-button" title="مشاهده" target="_blank">

@@ -48,11 +48,11 @@ export async function getDashboard() {
 
 // Products
 export async function getProducts(params = {}) {
-  return apiGet('/api/products?' + new URLSearchParams(params).toString());
+  return apiGet('/api/products/admin/list?' + new URLSearchParams(params).toString());
 }
 
 export async function getProduct(id) {
-  return apiGet(`/api/products/${id}`);
+  return apiGet(`/api/products/admin/${encodeURIComponent(id)}`);
 }
 
 export async function createProduct(productData) {

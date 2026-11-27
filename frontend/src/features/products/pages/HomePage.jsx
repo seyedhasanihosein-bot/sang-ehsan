@@ -1,7 +1,6 @@
 import {
   ArrowLeft,
   Building2,
-  Check,
   Gem,
   Layers3,
   MessageCircleMore,
@@ -16,10 +15,13 @@ import MotionReveal from '../../../components/common/MotionReveal';
 import { CONTACT_INFO } from '../../../lib/constants';
 import { useLanguage } from '../../../app/providers/I18nProvider';
 import { getProducts } from '../services/productsApi';
+import { ProjectShowcase, StoneEstimator, StoneGallery } from '../components/StoneShowroom';
+import CncStoneAnimation from '../components/CncStoneAnimation';
 
 function HomePage() {
   const { t } = useLanguage();
   const [featuredProducts, setFeaturedProducts] = useState([]);
+  const [allProducts, setAllProducts] = useState([]);
   const [featuredStatus, setFeaturedStatus] = useState('loading');
   const reasons = [
     ['projectSelection', Gem],
@@ -40,6 +42,7 @@ function HomePage() {
   useEffect(() => {
     getProducts()
       .then((products) => {
+        setAllProducts(products);
         setFeaturedProducts(products.filter((product) => product.isFeatured));
         setFeaturedStatus('success');
       })
@@ -49,31 +52,15 @@ function HomePage() {
   return (
     <>
       <section className="hero">
+        <div className="hero__cnc" aria-hidden="true"><CncStoneAnimation /></div>
         <div className="container hero__content">
-          <p className="section-kicker hero__reveal hero__reveal--kicker">{t('home.heroKicker')}</p>
           <h1 className="hero__reveal hero__reveal--title">{t('home.heroTitle')}</h1>
-          <p className="hero__subtitle hero__reveal hero__reveal--subtitle">{t('home.heroSubtitle')}</p>
-          <div className="hero__actions hero__reveal hero__reveal--actions">
-            <Link className="button button--primary" to="/products">
-              {t('buttons.viewProducts')}
-              <ArrowLeft className="directional-icon" size={18} />
-            </Link>
-            <Link className="button button--outline" to="/contact">
-              {t('buttons.requestConsultation')}
-            </Link>
-          </div>
-          <ul className="trust-list hero__reveal hero__reveal--trust">
-            {['quality', 'luxuryProjects', 'nationwideDelivery', 'expertConsultation'].map(
-              (item) => (
-                <li key={item}>
-                  <Check aria-hidden="true" size={15} />
-                  {t(`home.trust.${item}`)}
-                </li>
-              ),
-            )}
-          </ul>
         </div>
       </section>
+
+      <StoneGallery products={allProducts} />
+      <StoneEstimator products={allProducts} />
+      <ProjectShowcase />
 
       <section className="section">
         <div className="container">

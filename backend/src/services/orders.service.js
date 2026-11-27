@@ -29,14 +29,32 @@ function normalizeItem(item) {
 }
 
 export function validateOrderData(body) {
+  if (!body || typeof body !== 'object' || Array.isArray(body)) {
+    return { valid: false, message: 'اطلاعات سفارش معتبر نیست.' };
+  }
   const { customer = {}, projectType = '', message = '', items } = body;
 
-  if (!customer.fullName?.trim() || !customer.phone?.trim() || !customer.city?.trim()) {
+  if (!customer || typeof customer !== 'object' || Array.isArray(customer) ||
+      typeof customer.fullName !== 'string' || !customer.fullName.trim() || customer.fullName.length > 120 ||
+      typeof customer.phone !== 'string' || !/^[+\d\s().-]{7,24}$/.test(customer.phone) ||
+      typeof customer.city !== 'string' || !customer.city.trim() || customer.city.length > 100 ||
+      (customer.address !== undefined && (typeof customer.address !== 'string' || customer.address.length > 500)) ||
+      (projectType !== undefined && (typeof projectType !== 'string' || projectType.length > 120)) ||
+      (message !== undefined && (typeof message !== 'string' || message.length > 3000))) {
     return { valid: false, message: 'نام، شماره تماس و شهر الزامی هستند.' };
   }
 
-  if (!Array.isArray(items) || items.length === 0) {
+  if (!Array.isArray(items) || items.length === 0 || items.length > 50) {
     return { valid: false, message: 'سبد سفارش نباید خالی باشد.' };
+  }
+
+  if (items.some((item) => !item || typeof item !== 'object' || Array.isArray(item) ||
+    !Number.isSafeInteger(Number(item.quantity)) || Number(item.quantity) < 1 || Number(item.quantity) > 1000 ||
+    typeof item.productId !== 'string' || item.productId.length > 160 ||
+    typeof item.slug !== 'string' || item.slug.length > 160 ||
+    typeof item.name !== 'string' || !item.name.trim() || item.name.length > 200 ||
+    ['dimensions', 'thickness', 'finishType', 'notes'].some((key) => item[key] !== undefined && (typeof item[key] !== 'string' || item[key].length > 500)))) {
+    return { valid: false, message: 'اطلاعات یکی از محصولات معتبر نیست.' };
   }
 
   const normalizedItems = items.map(normalizeItem);

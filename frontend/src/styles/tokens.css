@@ -4,24 +4,24 @@
 
 :root {
   /* ----- Typography ----- */
-  --font-main: "IRANYekan", "Vazirmatn", "Vazir", Tahoma, sans-serif;
+  --font-main: "Vazirmatn", "Shabnam", "Peyda", Tahoma, sans-serif;
 
   /* ----- Gold Typography Colors (dark default) ----- */
-  --text-gold: #C9A227;
-  --text-gold-bright: #F4D35E;
-  --text-gold-light: #FFE89A;
-  --text-gold-dark: #9C7412;
-  --text-primary: #F5F5F5;
-  --text-secondary: #B8B8B8;
-  --text-heading: var(--text-gold-bright);
+  --text-gold: #D4AF37;
+  --text-gold-bright: #F1D77A;
+  --text-gold-light: #FCF6BA;
+  --text-gold-dark: #9C7821;
+  --text-primary: #F8F9FA;
+  --text-secondary: #ADB5BD;
+  --text-heading: #F8F9FA;
   --text-link: var(--text-gold);
   --text-link-hover: var(--text-gold-bright);
 
   /* ----- Border Radius ----- */
   --radius-sm: 4px;
   --radius-md: 8px;
-  --radius-card: 8px;
-  --radius-btn: 6px;
+  --radius-card: 10px;
+  --radius-btn: 5px;
   --radius-lg: 12px;
   --radius-pill: 999px;
 
@@ -31,7 +31,12 @@
   --duration-fast: 160ms;
   --duration-normal: 280ms;
   --duration-slow: 500ms;
+
+  --gold-gradient: linear-gradient(135deg, #BF953F 0%, #FCF6BA 32%, #B38728 68%, #FBF5B7 100%);
 }
+
+html:lang(en) { --font-main: 'Inter', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; }
+html:lang(ar) { --font-main: 'Noto Sans Arabic', 'Cairo', Tahoma, Arial, sans-serif; }
 
 /* ---- Light Theme gold token overrides ---- */
 [data-theme="light"] {

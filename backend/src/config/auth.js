@@ -1,4 +1,8 @@
-export const JWT_SECRET = process.env.JWT_SECRET || 'sang-ehsan-jwt-secret-change-in-production';
+const configuredSecret = process.env.JWT_SECRET;
+if (process.env.NODE_ENV === 'production' && (!configuredSecret || configuredSecret.length < 32)) {
+  throw new Error('Production requires a JWT_SECRET of at least 32 characters.');
+}
+export const JWT_SECRET = configuredSecret || 'development-only-sang-ehsan-jwt-secret-change-me';
 export const JWT_EXPIRES_IN = process.env.JWT_EXPIRES_IN || '24h';
 export const ROLES = {
   SUPER_ADMIN: 'super_admin',

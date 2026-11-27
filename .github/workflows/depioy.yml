@@ -18,15 +18,15 @@ jobs:
           script: |
             mkdir -p /root/backups
             tar --exclude='node_modules' --exclude='frontend/dist' -czf /root/backups/pre-deploy-$(date +%F-%H%M).tar.gz /opt/sang-ehsan
-
             cd /opt/sang-ehsan
             git fetch origin main
             git reset --hard origin/main
 
             cd /opt/sang-ehsan/frontend
             npm install
+            chmod -R +x node_modules/.bin
             npm run build
 
             cd /opt/sang-ehsan/backend
-            npm install --production
+            npm install --omit=dev
             pm2 restart sang-ehsan-backend --update-envs

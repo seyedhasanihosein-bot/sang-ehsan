@@ -26,6 +26,10 @@ export function listProducts(filters = {}) {
   return products;
 }
 
+export function listPublicProducts(filters = {}) {
+  return listProducts({ ...filters, isActive: true }).map(toPublicProduct);
+}
+
 export function getProduct(identifier) {
   const product = getProductByIdentifier(identifier);
   return product;

@@ -45,6 +45,20 @@ function ProductDetailsPage() {
     loadProduct();
   }, [slug]);
 
+  useEffect(() => {
+    if (!product) return undefined;
+    const structuredData = [
+      { '@context': 'https://schema.org', '@type': 'Product', name: product.name, description: product.description, image: getProductImages(product).map((path) => new URL(path, window.location.origin).href), category: product.stoneType || product.category, brand: { '@type': 'Brand', name: 'سنگ احسان' } },
+      { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'خانه', item: window.location.origin }, { '@type': 'ListItem', position: 2, name: 'کاتالوگ سنگ', item: `${window.location.origin}/products` }, { '@type': 'ListItem', position: 3, name: product.name, item: window.location.href }] },
+    ];
+    const script = document.createElement('script');
+    script.type = 'application/ld+json';
+    script.dataset.pageStructuredData = 'true';
+    script.textContent = JSON.stringify(structuredData);
+    document.head.appendChild(script);
+    return () => script.remove();
+  }, [product]);
+
   if (status === 'loading') {
     return <section className="section"><div className="container"><div className="details-skeleton" aria-label={t('common.loading')}><div className="skeleton-block" /><div className="skeleton-block skeleton-block--content" /></div></div></section>;
   }

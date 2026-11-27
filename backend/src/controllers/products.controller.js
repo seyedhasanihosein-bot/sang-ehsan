@@ -1,4 +1,5 @@
-import { listProducts, getProduct, createProduct, updateProduct, deleteProduct } from '../services/products.service.js';
+import { listProducts, listPublicProducts, getProduct, createProduct, updateProduct, deleteProduct } from '../services/products.service.js';
+import { toPublicProduct } from '../repositories/products.repository.js';
 import { successResponse, errorResponse } from '../utils/apiResponse.js';
 import { logActivity } from '../services/logs.service.js';
 import { randomUUID } from 'crypto';
@@ -15,21 +16,52 @@ function slugify(text) {
     .replace(/-+$/, '');
 }
 
+function validateProductPayload(body) {
+  if (!body || typeof body !== 'object' || Array.isArray(body)) return 'اطلاعات محصول معتبر نیست.';
+  const textFields = ['name', 'englishName', 'arabicName', 'slug', 'category', 'englishCategory', 'arabicCategory', 'stoneType', 'englishStoneType', 'arabicStoneType', 'color', 'englishColor', 'arabicColor', 'origin', 'englishOrigin', 'arabicOrigin', 'dimensions', 'englishDimensions', 'arabicDimensions', 'thickness', 'englishThickness', 'arabicThickness', 'stockStatus', 'priceStatus', 'unit', 'description', 'englishDescription', 'arabicDescription', 'technicalSpecs', 'englishTechnicalSpecs', 'arabicTechnicalSpecs', 'mainImage'];
+  if (textFields.some((field) => body[field] !== undefined && (typeof body[field] !== 'string' || body[field].length > (field.toLowerCase().includes('description') || field.toLowerCase().includes('specs') ? 12000 : 500)))) return 'یکی از فیلدهای متنی محصول معتبر نیست.';
+  if (body.slug && !/^[\p{L}\p{N}_-]+$/u.test(body.slug)) return 'شناسهٔ محصول معتبر نیست.';
+  if (body.stockStatus !== undefined && !['in-stock', 'out-of-stock'].includes(body.stockStatus)) return 'وضعیت موجودی معتبر نیست.';
+  if (body.priceStatus !== undefined && !['contact', 'fixed'].includes(body.priceStatus)) return 'نوع قیمت معتبر نیست.';
+  for (const field of ['price', 'discountPrice', 'stockQuantity', 'lowStockThreshold']) {
+    if (body[field] !== undefined && body[field] !== null && (!Number.isFinite(Number(body[field])) || Number(body[field]) < 0 || Number(body[field]) > 1_000_000_000_000)) return 'مقدار قیمت یا موجودی معتبر نیست.';
+  }
+  for (const field of ['finishType', 'englishFinishType', 'arabicFinishType', 'applications', 'englishApplications', 'arabicApplications', 'images', 'galleryImages']) {
+    if (body[field] !== undefined && (!Array.isArray(body[field]) || body[field].length > 100 || body[field].some((value) => typeof value !== 'string' || value.length > 2048))) return 'فهرست مشخصات یا تصاویر معتبر نیست.';
+  }
+  for (const field of ['isFeatured', 'isActive']) {
+    if (body[field] !== undefined && typeof body[field] !== 'boolean') return 'وضعیت نمایش محصول باید درست یا نادرست باشد.';
+  }
+  return null;
+}
+
 export function getAllProducts(request, response) {
-  const products = listProducts(request.query);
+  const products = listPublicProducts(request.query);
   return successResponse(response, products);
+}
+
+export function getAllAdminProducts(request, response) {
+  return successResponse(response, listProducts(request.query));
 }
 
 export function getProductByIdentifier(request, response) {
   const product = getProduct(request.params.identifier);
-  if (!product) {
+  if (!product || product.isActive === false) {
     return errorResponse(response, 'محصول موردنظر پیدا نشد.', 404);
   }
+  return successResponse(response, toPublicProduct(product));
+}
+
+export function getAdminProductById(request, response) {
+  const product = getProduct(request.params.id);
+  if (!product) return errorResponse(response, 'محصول موردنظر پیدا نشد.', 404);
   return successResponse(response, product);
 }
 
 export async function createProductHandler(request, response) {
   const body = request.body;
+  const validationError = validateProductPayload(body);
+  if (validationError) return errorResponse(response, validationError, 400);
   if (!body.name || !body.category) {
     return errorResponse(response, 'نام و دسته‌بندی محصول الزامی است.', 400);
   }
@@ -98,6 +130,8 @@ export async function updateProductHandler(request, response) {
   }
 
   const body = request.body;
+  const validationError = validateProductPayload(body);
+  if (validationError) return errorResponse(response, validationError, 400);
   const updates = {};
   const fields = ['name', 'englishName', 'arabicName', 'slug', 'category', 'englishCategory', 'arabicCategory',
     'stoneType', 'englishStoneType', 'arabicStoneType', 'color', 'englishColor', 'arabicColor',
