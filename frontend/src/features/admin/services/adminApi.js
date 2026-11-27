@@ -117,7 +117,7 @@ export async function updateSettings(settingsData) {
 
 // Inventory
 export async function getInventory() {
-  return apiGet('/api/products?lowStock=true');
+  return apiGet('/api/products/admin/list?lowStock=true');
 }
 
 export async function adjustStock(productId, adjustment) {

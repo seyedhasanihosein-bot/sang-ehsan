@@ -4,8 +4,7 @@
 
 html {
   scroll-behavior: smooth;
-  direction: rtl;
-  text-align: right;
+  text-align: start;
 }
 
 body {
@@ -15,7 +14,7 @@ body {
   color: var(--color-text);
   background: var(--color-bg);
   font-family: var(--font-main);
-  text-align: right;
+  text-align: start;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   line-height: 1.8;
@@ -28,7 +27,7 @@ textarea,
 select {
   font: inherit;
   font-family: var(--font-main);
-  text-align: right;
+  text-align: start;
 }
 
 button,
@@ -108,7 +107,7 @@ p {
 }
 
 p {
-  text-align: right;
+  text-align: start;
   line-height: 1.8;
   letter-spacing: 0;
 }

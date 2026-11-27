@@ -21,7 +21,7 @@ export function getFeaturedProducts() {
 
 export function toPublicProduct(product) {
   if (!product) return null;
-  const { price, priceStatus, unitPrice, discountPrice, ...publicProduct } = product;
+  const { price, priceStatus, unitPrice, discountPrice, stockQuantity, lowStockThreshold, ...publicProduct } = product;
   return publicProduct;
 }
 

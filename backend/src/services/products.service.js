@@ -5,7 +5,8 @@ export function listProducts(filters = {}) {
   if (filters.category) products = products.filter((p) => p.category === filters.category);
   if (filters.stoneType) products = products.filter((p) => p.stoneType === filters.stoneType);
   if (filters.search) {
-    const q = filters.search.toLowerCase();
+    if (typeof filters.search !== 'string') return [];
+    const q = filters.search.slice(0, 120).toLowerCase();
     products = products.filter((p) =>
       (p.name || '').toLowerCase().includes(q) ||
       (p.englishName || '').toLowerCase().includes(q) ||

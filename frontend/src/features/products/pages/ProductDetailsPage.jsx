@@ -142,7 +142,9 @@ function ProductDetailsPage() {
           <MotionReveal className="details-content" delay={100}>
             <div className="details-content__badges">
               {product.isFeatured && <span>{t('status.premium')}</span>}
-              <span className="is-available">{t('status.inStock')}</span>
+              <span className={product.stockStatus === 'in-stock' ? 'is-available' : 'is-unavailable'}>
+                {t(product.stockStatus === 'in-stock' ? 'status.inStock' : 'status.outOfStock')}
+              </span>
             </div>
             <p className="section-kicker">
               {getLocalizedProductField(product, language, 'stoneType')}

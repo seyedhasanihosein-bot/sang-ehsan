@@ -1353,3 +1353,4 @@
 @keyframes hero-art-drift { from { transform:scale(1.015) translate3d(-.35%,0,0); } to { transform:scale(1.055) translate3d(.35%,-.25%,0); } }
 @media(max-width:760px) { .hero__cnc { inset:0; width:100%; opacity:.44; } .hero__cnc .cnc-scene__svg { width:145%; max-width:none; } .hero::before { background:rgba(5,5,5,.58); } }
 @media(prefers-reduced-motion:reduce) { .hero__cnc,.hero__reveal--title { animation:none!important; } .hero__cnc { transform:none; } }
+.details-content__badges .is-unavailable { color:var(--color-danger); border:1px solid color-mix(in srgb,var(--color-danger) 48%,transparent); background:transparent; }

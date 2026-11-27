@@ -10,7 +10,7 @@ function slugify(text) {
     .toLowerCase()
     .trim()
     .replace(/\s+/g, '-')
-    .replace(/[^\w\-]+/g, '')
+    .replace(/[^\p{L}\p{N}_-]+/gu, '')
     .replace(/\-\-+/g, '-')
     .replace(/^-+/, '')
     .replace(/-+$/, '');
@@ -20,15 +20,17 @@ function validateProductPayload(body) {
   if (!body || typeof body !== 'object' || Array.isArray(body)) return 'اطلاعات محصول معتبر نیست.';
   const textFields = ['name', 'englishName', 'arabicName', 'slug', 'category', 'englishCategory', 'arabicCategory', 'stoneType', 'englishStoneType', 'arabicStoneType', 'color', 'englishColor', 'arabicColor', 'origin', 'englishOrigin', 'arabicOrigin', 'dimensions', 'englishDimensions', 'arabicDimensions', 'thickness', 'englishThickness', 'arabicThickness', 'stockStatus', 'priceStatus', 'unit', 'description', 'englishDescription', 'arabicDescription', 'technicalSpecs', 'englishTechnicalSpecs', 'arabicTechnicalSpecs', 'mainImage'];
   if (textFields.some((field) => body[field] !== undefined && (typeof body[field] !== 'string' || body[field].length > (field.toLowerCase().includes('description') || field.toLowerCase().includes('specs') ? 12000 : 500)))) return 'یکی از فیلدهای متنی محصول معتبر نیست.';
-  if (body.slug && !/^[\p{L}\p{N}_-]+$/u.test(body.slug)) return 'شناسهٔ محصول معتبر نیست.';
+  if (body.slug && (body.slug.length > 180 || !/^[\p{L}\p{N}_-]+$/u.test(body.slug))) return 'شناسهٔ محصول معتبر نیست.';
   if (body.stockStatus !== undefined && !['in-stock', 'out-of-stock'].includes(body.stockStatus)) return 'وضعیت موجودی معتبر نیست.';
   if (body.priceStatus !== undefined && !['contact', 'fixed'].includes(body.priceStatus)) return 'نوع قیمت معتبر نیست.';
   for (const field of ['price', 'discountPrice', 'stockQuantity', 'lowStockThreshold']) {
-    if (body[field] !== undefined && body[field] !== null && (!Number.isFinite(Number(body[field])) || Number(body[field]) < 0 || Number(body[field]) > 1_000_000_000_000)) return 'مقدار قیمت یا موجودی معتبر نیست.';
+    if (body[field] !== undefined && body[field] !== null && (!['number', 'string'].includes(typeof body[field]) || !String(body[field]).trim() || !Number.isFinite(Number(body[field])) || Number(body[field]) < 0 || Number(body[field]) > 1_000_000_000_000)) return 'مقدار قیمت یا موجودی معتبر نیست.';
   }
   for (const field of ['finishType', 'englishFinishType', 'arabicFinishType', 'applications', 'englishApplications', 'arabicApplications', 'images', 'galleryImages']) {
     if (body[field] !== undefined && (!Array.isArray(body[field]) || body[field].length > 100 || body[field].some((value) => typeof value !== 'string' || value.length > 2048))) return 'فهرست مشخصات یا تصاویر معتبر نیست.';
+    if (['images', 'galleryImages'].includes(field) && Array.isArray(body[field]) && body[field].some((url) => url && !((url.startsWith('/') && !url.startsWith('//')) || /^https:\/\/[^\s]+$/i.test(url)))) return 'نشانی تصویر باید امن و معتبر باشد.';
   }
+  if (body.mainImage && !((body.mainImage.startsWith('/') && !body.mainImage.startsWith('//')) || /^https:\/\/[^\s]+$/i.test(body.mainImage))) return 'نشانی تصویر باید امن و معتبر باشد.';
   for (const field of ['isFeatured', 'isActive']) {
     if (body[field] !== undefined && typeof body[field] !== 'boolean') return 'وضعیت نمایش محصول باید درست یا نادرست باشد.';
   }
@@ -62,12 +64,13 @@ export async function createProductHandler(request, response) {
   const body = request.body;
   const validationError = validateProductPayload(body);
   if (validationError) return errorResponse(response, validationError, 400);
-  if (!body.name || !body.category) {
+  if (!body.name?.trim() || !body.category?.trim()) {
     return errorResponse(response, 'نام و دسته‌بندی محصول الزامی است.', 400);
   }
+  const id = `prod_${randomUUID()}`;
   const product = {
-    id: `prod_${randomUUID()}`,
-    slug: body.slug || slugify(body.name || body.englishName || 'product'),
+    id,
+    slug: body.slug || slugify(body.name || body.englishName || 'product') || id,
     name: body.name || '',
     englishName: body.englishName || '',
     arabicName: body.arabicName || '',
