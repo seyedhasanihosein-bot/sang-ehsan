@@ -1,5 +1,6 @@
 /* ========== ADMIN LAYOUT ========== */
 .admin-layout {
+  position: relative;
   display: flex;
   min-height: 100vh;
   background: var(--color-bg);
@@ -32,6 +33,8 @@
   height: 100vh;
   overflow-y: auto;
 }
+
+.admin-sidebar-backdrop { display: none; }
 
 .admin-sidebar__brand {
   padding: 18px 20px;
@@ -603,9 +606,12 @@
   .admin-sidebar {
     position: fixed;
     z-index: 50;
+    inset-inline-start: 0;
     transform: translateX(-100%);
     transition: transform var(--duration-normal) var(--ease-luxury);
   }
+
+  .admin-sidebar-backdrop { display: block; position: fixed; z-index: 49; inset: 0; width: 100%; height: 100%; border: 0; background: rgba(0,0,0,.58); }
 
   .admin-sidebar.is-open {
     transform: translateX(0);
@@ -624,6 +630,11 @@
   }
 }
 
+@media (max-width: 900px) {
+  [dir='rtl'] .admin-sidebar { transform: translateX(100%); }
+  [dir='rtl'] .admin-sidebar.is-open { transform: translateX(0); }
+}
+
 @media (max-width: 600px) {
   .admin-stats-grid {
     grid-template-columns: 1fr;
@@ -640,6 +651,7 @@
 
 /* ========== LOGIN PAGE ========== */
 .admin-login-page {
+  position: relative;
   min-height: 100vh;
   display: flex;
   align-items: center;
@@ -647,6 +659,8 @@
   background: var(--color-bg);
   padding: 20px;
 }
+
+.admin-login-controls { position: absolute; inset-block-start: 18px; inset-inline-end: 18px; z-index: 1; display: flex; align-items: center; gap: 10px; max-width: calc(100% - 36px); flex-wrap: wrap; }
 
 .admin-login-card {
   width: 100%;

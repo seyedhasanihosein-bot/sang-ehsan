@@ -86,6 +86,9 @@
   },
   "admin": {
     "loginTitle": "Admin Login",
+    "loginPrompt": "Sign in to continue.",
+    "loginRequired": "Enter your email and password.",
+    "loginError": "Could not sign in. Please try again.",
     "dashboard": "Admin Dashboard",
     "products": "Products",
     "addProduct": "Add Product",
@@ -103,6 +106,7 @@
     "ordersKicker": "Admin Panel",
     "noOrders": "No orders have been placed.",
     "viewOrder": "View Order"
+    ,"sidebar": {"dashboard":"Dashboard","products":"Products","orders":"Orders","users":"Users","inventory":"Inventory","uploads":"Image uploads","logs":"Activity logs","settings":"Settings","admin":"Admin","logout":"Log out","menu":"Menu","welcome":"Welcome"}
   },
   "home": {
     "heroKicker": "The Architect’s Choice for Enduring Projects",
@@ -152,6 +156,9 @@
     },
     "ctaKicker": "Expert Consultation",
     "ctaTitle": "Choose the finest stone for your project. Speak with us today."
+  },
+  "showroom": {
+    "galleryTitle": "Natural Stone Library", "galleryHeading": "Slabs for Your Architectural Vision", "galleryDescription": "Explore stone surfaces by type, color, finish, and project use.", "all": "All", "stoneType": "Stone type", "color": "Color", "finish": "Finish", "application": "Application", "zoom": "Enlarge texture", "viewDetails": "View details", "empty": "No stones match these filters.", "close": "Close", "singleSlab": "Single slab view", "bookmatch": "Four-slab bookmatch preview", "naturalStone": "Natural stone", "estimateKicker": "Initial project estimate", "estimateTitle": "Calculate the stone area you need", "estimateDescription": "Send your project details to our specialist for an accurate price and availability estimate.", "space": "Area", "roomFloor": "Room floor", "lobbyWall": "Lobby wall", "stairs": "Stairs", "counter": "Counter / table", "stepCount": "Number of steps", "length": "Length (m)", "width": "Width (m)", "chooseStone": "Choose stone", "areaWithWaste": "Area with recommended 10% allowance", "sendEstimate": "Send details to a specialist", "estimateDisclaimer": "This is an initial estimate and does not replace measurement and installer approval.", "estimateMessage": "Stone estimate request", "netArea": "Net area", "recommendedWaste": "With recommended 10% allowance", "selecting": "Selecting", "projectsKicker": "From quarry to architecture", "projectsTitle": "Completed projects", "projectsDescription": "Examples of natural stone in residential and commercial spaces.", "sampleProject": "Sample project layout", "sampleDisclaimer": "Illustrative image; replace with details of an actual project.", "residentialVilla": "Residential villa", "hotelLobby": "Hotel lobby", "modernInterior": "Contemporary interior", "lashtarAzna": "Lashtar and Azna", "bookmatchMarble": "Bookmatched marble", "travertineDehbid": "Travertine and Dehbid", "flooring": "Room floor"
   },
   "catalog": {
     "kicker": "Natural Stone Collection",

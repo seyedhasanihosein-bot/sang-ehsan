@@ -12,7 +12,7 @@ function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="container site-footer__content">
-        <MotionReveal>
+        <MotionReveal className="site-footer__brand">
           <div>
           <p className="section-kicker">EHSAAN STONE</p>
           <h2>{name}</h2>

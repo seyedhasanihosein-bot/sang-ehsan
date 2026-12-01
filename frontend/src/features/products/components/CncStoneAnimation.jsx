@@ -50,14 +50,32 @@ function CncStoneAnimation() {
           <filter id="cnc-contact-shadow" x="-100%" y="-100%" width="300%" height="300%">
             <feGaussianBlur stdDeviation="5" />
           </filter>
-          <clipPath id="cnc-slab-top-clip">
+        <clipPath id="cnc-slab-top-clip">
             <path d="M72 269 647 241 700 390 122 431Z" />
           </clipPath>
+          <linearGradient id="cnc-worker-coat" x1="0" y1="0" x2="1" y2="1">
+            <stop stopColor="#555653" />
+            <stop offset="1" stopColor="#202322" />
+          </linearGradient>
         </defs>
 
         {/* Warm ambient light and soft grounding shadow */}
         <ellipse cx="393" cy="429" rx="292" ry="30" fill="#574a38" opacity=".22" filter="url(#cnc-soft-shadow)" />
         <ellipse cx="383" cy="418" rx="235" ry="17" fill="#f2dfbd" opacity=".22" />
+
+        {/* Engineer observing from behind the machine's guarded work area. */}
+        <g className="cnc-engineer" opacity=".9" aria-hidden="true">
+          <path d="M675 173c-13 0-23 11-23 25v18h45v-18c0-14-9-25-22-25Z" fill="#c4a15e" />
+          <path d="M649 197c1-16 12-27 27-27 15 0 26 11 27 27Z" fill="#d5b36e" />
+          <path d="M673 197h30v10h-30Z" fill="#aa884b" />
+          <path d="M659 212c4-5 10-8 17-8 13 0 23 10 23 23v17h-43v-20c0-5 1-9 3-12Z" fill="#b28c61" />
+          <path d="m650 245 44 2 16 91h-77Z" fill="url(#cnc-worker-coat)" stroke="#858174" strokeOpacity=".55" />
+          <path d="m659 247 13 5 7 86h-13Z" fill="#c3a15d" opacity=".78" />
+          <path d="m643 262-13 55 10 4 22-46m31-7 17 43-9 5-23-32" fill="none" stroke="#a58a68" strokeWidth="10" strokeLinecap="round" />
+          <path d="m650 334-4 69h15l11-66m12 0 8 66h15l-2-70" fill="#292c2a" />
+          <path d="m642 401 22 1 2 9h-29c0-5 2-8 5-10Zm40 0 20-1 5 10h-28Z" fill="#b59663" />
+          <path d="M634 315h12m48-5 12-4" stroke="#d9c59d" strokeWidth="3" strokeLinecap="round" />
+        </g>
 
         {/* Thick stone slab: top, beveled front edge, and dark underside */}
         <path d="m122 431 578-41 5 23-580 47Z" fill="#796d59" opacity=".8" />

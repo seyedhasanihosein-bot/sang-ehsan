@@ -54,6 +54,7 @@ export function LanguageProvider({ children }) {
     document.documentElement.lang = languageConfig.code;
     document.documentElement.dir = languageConfig.direction;
     document.body.dir = languageConfig.direction;
+    document.body.lang = languageConfig.code;
     try { window.localStorage.setItem(LANGUAGE_STORAGE_KEY, language); } catch {}
   }, [language]);
 
@@ -64,8 +65,10 @@ export function LanguageProvider({ children }) {
   }, []);
 
   const translate = useCallback(
-    (key, fallback = key) =>
-      getNestedValue(translations[language], key) ?? fallback,
+    (key, fallback = key) => {
+      const value = getNestedValue(translations[language], key);
+      return value ?? fallback;
+    },
     [language],
   );
 

@@ -12,6 +12,11 @@ function MotionReveal({ children, className = '', delay = 0, as: Tag = 'div' }) 
       return undefined;
     }
 
+    if (!('IntersectionObserver' in window)) {
+      setIsVisible(true);
+      return undefined;
+    }
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -19,7 +24,7 @@ function MotionReveal({ children, className = '', delay = 0, as: Tag = 'div' }) 
           observer.unobserve(entry.target);
         }
       },
-      { threshold: 0.12 },
+      { threshold: 0.12, rootMargin: '0px 0px -32px 0px' },
     );
 
     observer.observe(element);

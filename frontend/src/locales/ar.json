@@ -86,6 +86,9 @@
   },
   "admin": {
     "loginTitle": "تسجيل دخول الإدارة",
+    "loginPrompt": "سجّل الدخول للمتابعة.",
+    "loginRequired": "أدخل بريدك الإلكتروني وكلمة المرور.",
+    "loginError": "تعذر تسجيل الدخول. حاول مرة أخرى.",
     "dashboard": "لوحة التحكم",
     "products": "المنتجات",
     "addProduct": "إضافة منتج",
@@ -103,6 +106,7 @@
     "ordersKicker": "لوحة الإدارة",
     "noOrders": "لم يتم تسجيل أي طلبات.",
     "viewOrder": "عرض الطلب"
+    ,"sidebar": {"dashboard":"لوحة التحكم","products":"المنتجات","orders":"الطلبات","users":"المستخدمون","inventory":"المخزون","uploads":"رفع الصور","logs":"سجل النشاط","settings":"الإعدادات","admin":"المسؤول","logout":"تسجيل الخروج","menu":"القائمة","welcome":"مرحباً"}
   },
   "home": {
     "heroKicker": "اختيار المعماريين للمشاريع الخالدة",
@@ -152,6 +156,9 @@
     },
     "ctaKicker": "استشارة متخصصة",
     "ctaTitle": "اختر أفضل حجر لمشروعك. تواصل معنا اليوم."
+  },
+  "showroom": {
+    "galleryTitle": "مكتبة الحجر الطبيعي", "galleryHeading": "ألواح تناسب رؤيتك المعمارية", "galleryDescription": "استكشف أسطح الحجر حسب النوع واللون والتشطيب واستخدام المشروع.", "all": "الكل", "stoneType": "نوع الحجر", "color": "اللون", "finish": "التشطيب", "application": "الاستخدام", "zoom": "تكبير النسيج", "viewDetails": "عرض التفاصيل", "empty": "لا توجد أحجار تطابق هذه المرشحات.", "close": "إغلاق", "singleSlab": "عرض لوح واحد", "bookmatch": "معاينة تطابق أربعة ألواح", "naturalStone": "حجر طبيعي", "estimateKicker": "تقدير أولي للمشروع", "estimateTitle": "احسب مساحة الحجر المطلوبة", "estimateDescription": "أرسل تفاصيل مشروعك إلى المختص لتقدير السعر والتوفر بدقة.", "space": "المساحة", "roomFloor": "أرضية الغرفة", "lobbyWall": "جدار الردهة", "stairs": "الدرج", "counter": "منضدة / طاولة", "stepCount": "عدد الدرجات", "length": "الطول (م)", "width": "العرض (م)", "chooseStone": "اختر الحجر", "areaWithWaste": "المساحة مع نسبة هدر مقترحة ١٠٪", "sendEstimate": "أرسل التفاصيل إلى المختص", "estimateDisclaimer": "هذا تقدير أولي ولا يغني عن القياس وموافقة فني التركيب.", "estimateMessage": "طلب تقدير الحجر", "netArea": "المساحة الصافية", "recommendedWaste": "مع نسبة هدر مقترحة ١٠٪", "selecting": "قيد الاختيار", "projectsKicker": "من المحجر إلى العمارة", "projectsTitle": "مشاريع منفذة", "projectsDescription": "أمثلة على استخدام الحجر الطبيعي في المساحات السكنية والتجارية.", "sampleProject": "نموذج تصميم مشروع", "sampleDisclaimer": "صورة توضيحية؛ استبدلها بمعلومات مشروع حقيقي.", "residentialVilla": "فيلا سكنية", "hotelLobby": "ردهة فندق", "modernInterior": "تصميم داخلي معاصر", "lashtarAzna": "لاشتار وأزنا", "bookmatchMarble": "رخام متطابق العروق", "travertineDehbid": "ترافرتين ودهبيد", "flooring": "أرضية الغرفة"
   },
   "catalog": {
     "kicker": "مجموعة الحجر الطبيعي",

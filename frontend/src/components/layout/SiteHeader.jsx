@@ -1,5 +1,5 @@
 import { Menu, ShoppingCart, X } from 'lucide-react';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useLanguage } from '../../app/providers/I18nProvider';
 import { useCart } from '../../app/providers/CartProvider';
@@ -8,6 +8,7 @@ import ThemeToggle from './ThemeToggle';
 
 function SiteHeader() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const menuButtonRef = useRef(null);
   const { t } = useLanguage();
   const { cartCount } = useCart();
   const navigationItems = [
@@ -16,6 +17,24 @@ function SiteHeader() {
     ['/#about', 'navigation.about'],
     ['/contact', 'navigation.contact'],
   ];
+
+  useEffect(() => {
+    if (!isMenuOpen) return undefined;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const closeOnEscape = (event) => {
+      if (event.key === 'Escape') {
+        setIsMenuOpen(false);
+        menuButtonRef.current?.focus();
+      }
+    };
+    window.addEventListener('keydown', closeOnEscape);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener('keydown', closeOnEscape);
+    };
+  }, [isMenuOpen]);
 
   return (
     <header className="site-header motion-header">
@@ -26,7 +45,9 @@ function SiteHeader() {
         </Link>
 
         <button
+          ref={menuButtonRef}
           aria-expanded={isMenuOpen}
+          aria-controls="site-navigation"
           aria-label={t('common.menu')}
           className="site-header__menu-button"
           type="button"
@@ -35,7 +56,7 @@ function SiteHeader() {
           {isMenuOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
 
-        <nav className={`site-header__nav ${isMenuOpen ? 'is-open' : ''}`}>
+        <nav id="site-navigation" aria-label={t('navigation.home')} className={`site-header__nav ${isMenuOpen ? 'is-open' : ''}`}>
           {navigationItems.map(([path, label]) => (
             <NavLink
               key={path}

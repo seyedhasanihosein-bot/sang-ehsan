@@ -8,7 +8,8 @@ module.exports = {
     autorestart: true,
     watch: false,
     max_memory_restart: '500M',
-    env: { NODE_ENV: 'production', PORT: 5000 },
+    // Nginx is the only trusted hop and forwards the original scheme/IP.
+    env: { NODE_ENV: 'production', PORT: 5000, TRUST_PROXY: '1' },
     // Keep secrets in the deployment environment; never commit credentials here.
   }],
 };
